@@ -1,0 +1,550 @@
+{
+ "snacks": [
+  {
+   "id": "chips",
+   "usda": "chips",
+   "name": "Potato chips",
+   "aka": "crisps",
+   "serving": {
+    "label": "1 small packet",
+    "g": 28
+   },
+   "liquid": false,
+   "note": "Chips are crunchy and salty, which is a big part of their appeal. Roasted chana, popcorn and nuts keep the crunch; fruit swaps the salt for sweetness.",
+   "alternatives": [
+    "roasted-chana",
+    "popcorn",
+    "guava",
+    "apple"
+   ],
+   "nutrients": {
+    "energy": 532,
+    "water": 1.86,
+    "protein": 6.39,
+    "fat": 34,
+    "satFat": 3.4,
+    "carbs": 53.8,
+    "fibre": 3.1,
+    "sugars": 0.33,
+    "calcium": 21,
+    "iron": 1.28,
+    "magnesium": 63,
+    "phosphorus": 153,
+    "potassium": 1200,
+    "sodium": 527,
+    "zinc": 1.09,
+    "vitC": 21.6,
+    "folate": 29,
+    "vitA": 0,
+    "vitE": 10.4,
+    "vitK": 22.1,
+    "vitB6": 0.531,
+    "betaCarotene": 0
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Snacks, potato chips, plain, salted",
+    "id": "FDC 169677",
+    "url": "https://fdc.nal.usda.gov/food-details/169677/nutrients"
+   },
+   "image": null
+  },
+  {
+   "id": "biscuits",
+   "usda": "marie",
+   "name": "Plain biscuits",
+   "aka": "Marie-type tea biscuits",
+   "serving": {
+    "label": "5 biscuits",
+    "g": 28
+   },
+   "liquid": false,
+   "note": "Tea-time biscuits are easy to eat by the handful. A banana or a guava is just as portable and brings fibre and potassium.",
+   "alternatives": [
+    "banana",
+    "guava",
+    "roasted-chana",
+    "apple"
+   ],
+   "nutrients": {
+    "energy": 406,
+    "water": 9.79,
+    "protein": 7.05,
+    "fat": 10.6,
+    "satFat": 5.29,
+    "carbs": 70.5,
+    "fibre": 3.5,
+    "sugars": 21.2,
+    "calcium": 0,
+    "iron": 0,
+    "magnesium": 28,
+    "phosphorus": 193,
+    "potassium": 307,
+    "sodium": 370,
+    "zinc": 0.61,
+    "vitC": 0,
+    "folate": 186,
+    "vitA": 1,
+    "vitE": 0.45,
+    "vitK": 3.8,
+    "vitB6": 0.074,
+    "betaCarotene": 0
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Cookies, Marie biscuit",
+    "id": "FDC 171867",
+    "url": "https://fdc.nal.usda.gov/food-details/171867/nutrients"
+   },
+   "image": null
+  },
+  {
+   "id": "cookies",
+   "usda": "cookies",
+   "name": "Chocolate chip cookies",
+   "aka": "",
+   "serving": {
+    "label": "2 cookies",
+    "g": 26
+   },
+   "liquid": false,
+   "note": "Cookies combine sugar and fat in a small, dense package. Fruit provides sweetness with far fewer calories per bite; nuts are similar in energy but bring protein and fibre.",
+   "alternatives": [
+    "apple",
+    "banana",
+    "dates",
+    "almonds"
+   ],
+   "nutrients": {
+    "energy": 492,
+    "water": 3.57,
+    "protein": 5.1,
+    "fat": 24.7,
+    "satFat": 8.09,
+    "carbs": 65.4,
+    "fibre": 2,
+    "sugars": 32.9,
+    "calcium": 21,
+    "iron": 5.58,
+    "magnesium": 41,
+    "phosphorus": 109,
+    "potassium": 171,
+    "sodium": 311,
+    "zinc": 0.72,
+    "vitC": 0,
+    "folate": 92,
+    "vitA": 0,
+    "vitE": 2.01,
+    "vitK": 33.7,
+    "vitB6": 0.058,
+    "betaCarotene": 0
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",
+    "id": "FDC 172716",
+    "url": "https://fdc.nal.usda.gov/food-details/172716/nutrients"
+   },
+   "image": null
+  },
+  {
+   "id": "chocolate",
+   "usda": "chocolate",
+   "name": "Milk chocolate",
+   "aka": "",
+   "serving": {
+    "label": "1 bar",
+    "g": 44
+   },
+   "liquid": false,
+   "note": "If it's the sweetness you want, two dates or a cup of strawberries deliver it. Dates are still sugary, but they come with fibre and potassium instead of saturated fat.",
+   "alternatives": [
+    "dates",
+    "strawberry",
+    "banana",
+    "almonds"
+   ],
+   "nutrients": {
+    "energy": 535,
+    "water": 1.5,
+    "protein": 7.65,
+    "fat": 29.7,
+    "satFat": 18.5,
+    "carbs": 59.4,
+    "fibre": 3.4,
+    "sugars": 51.5,
+    "calcium": 189,
+    "iron": 2.35,
+    "magnesium": 63,
+    "phosphorus": 208,
+    "potassium": 372,
+    "sodium": 79,
+    "zinc": 2.3,
+    "vitC": 0,
+    "folate": 11,
+    "vitA": 59,
+    "vitE": 0.51,
+    "vitK": 5.7,
+    "vitB6": 0.036,
+    "betaCarotene": 0
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Candies, milk chocolate",
+    "id": "FDC 167587",
+    "url": "https://fdc.nal.usda.gov/food-details/167587/nutrients"
+   },
+   "image": null
+  },
+  {
+   "id": "juice-drink",
+   "usda": "ojdrink",
+   "name": "Packaged orange juice drink",
+   "aka": "juice drink, not 100% juice",
+   "serving": {
+    "label": "1 drink box (250 ml)",
+    "g": 263
+   },
+   "liquid": true,
+   "note": "Juice drinks are mostly water and sugar. A whole orange has about half the sugar of one box, plus fibre, more vitamin C and something to chew.",
+   "alternatives": [
+    "orange",
+    "guava",
+    "watermelon"
+   ],
+   "nutrients": {
+    "energy": 54,
+    "water": 86.2,
+    "protein": 0.2,
+    "fat": 0,
+    "satFat": 0,
+    "carbs": 13.4,
+    "fibre": 0.2,
+    "sugars": 9.36,
+    "calcium": 2,
+    "iron": 0.11,
+    "magnesium": 3,
+    "phosphorus": 4,
+    "potassium": 42,
+    "sodium": 2,
+    "zinc": 0.02,
+    "vitC": 15,
+    "folate": 4,
+    "vitA": 2,
+    "vitE": 0.02,
+    "vitK": 0,
+    "vitB6": 0.5,
+    "betaCarotene": 7
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Beverages, Orange juice drink",
+    "id": "FDC 169044",
+    "url": "https://fdc.nal.usda.gov/food-details/169044/nutrients"
+   },
+   "image": null
+  },
+  {
+   "id": "apple-juice",
+   "usda": "applejuice",
+   "name": "100% apple juice",
+   "aka": "",
+   "serving": {
+    "label": "1 glass (240 ml)",
+    "g": 248
+   },
+   "liquid": true,
+   "note": "Even unsweetened juice counts as free sugar under WHO guidance. The NHS suggests limiting juice to 150 ml a day. A whole apple keeps the fibre that juicing removes.",
+   "alternatives": [
+    "apple",
+    "orange",
+    "pear"
+   ],
+   "nutrients": {
+    "energy": 46,
+    "water": 88.2,
+    "protein": 0.1,
+    "fat": 0.13,
+    "satFat": 0.022,
+    "carbs": 11.3,
+    "fibre": 0.2,
+    "sugars": 9.62,
+    "calcium": 8,
+    "iron": 0.12,
+    "magnesium": 5,
+    "phosphorus": 7,
+    "potassium": 101,
+    "sodium": 4,
+    "zinc": 0.02,
+    "vitC": 38.5,
+    "folate": 0,
+    "vitA": 0,
+    "vitE": 0.01,
+    "vitK": 0,
+    "vitB6": 0.018,
+    "betaCarotene": 0
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Apple juice, canned or bottled, unsweetened, with added ascorbic acid",
+    "id": "FDC 167771",
+    "url": "https://fdc.nal.usda.gov/food-details/167771/nutrients"
+   },
+   "image": null
+  },
+  {
+   "id": "cola",
+   "usda": "cola",
+   "name": "Cola",
+   "aka": "regular, not diet",
+   "serving": {
+    "label": "1 can (355 ml)",
+    "g": 370
+   },
+   "liquid": true,
+   "note": "A can of cola contains about 37 g of sugar and nothing else of nutritional value. Watermelon or an orange gives sweetness and water with fibre and vitamins.",
+   "alternatives": [
+    "watermelon",
+    "orange",
+    "kiwi"
+   ],
+   "nutrients": {
+    "energy": 42,
+    "water": 89.4,
+    "protein": 0,
+    "fat": 0.25,
+    "satFat": 0,
+    "carbs": 10.4,
+    "fibre": 0,
+    "sugars": 9.94,
+    "calcium": 1,
+    "iron": 0.02,
+    "magnesium": 0,
+    "phosphorus": 9,
+    "potassium": 5,
+    "sodium": 3,
+    "zinc": 0.09,
+    "vitC": 0,
+    "folate": 0,
+    "vitA": 0,
+    "vitE": 0,
+    "vitK": 0,
+    "vitB6": 0,
+    "betaCarotene": 0
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Beverages, carbonated, cola, regular",
+    "id": "FDC 174852",
+    "url": "https://fdc.nal.usda.gov/food-details/174852/nutrients"
+   },
+   "image": null
+  }
+ ],
+ "alternatives": [
+  {
+   "id": "roasted-chana",
+   "usda": "chickpeas",
+   "name": "Roasted chana",
+   "serving": {
+    "label": "a small handful",
+    "g": 30
+   },
+   "dataNote": "USDA has no entry for roasted chana. Values shown are for dry (raw) chickpeas; dry-roasting removes a little more water, so roasted chana is slightly more energy-dense per gram than shown.",
+   "nutrients": {
+    "energy": 378,
+    "water": 7.68,
+    "protein": 20.5,
+    "fat": 6.04,
+    "satFat": 0.603,
+    "carbs": 63,
+    "fibre": 12.2,
+    "sugars": 10.7,
+    "calcium": 57,
+    "iron": 4.31,
+    "magnesium": 79,
+    "phosphorus": 252,
+    "potassium": 718,
+    "sodium": 24,
+    "zinc": 2.76,
+    "vitC": 4,
+    "folate": 557,
+    "vitA": 3,
+    "vitE": 0.82,
+    "vitK": 9,
+    "vitB6": 0.535,
+    "betaCarotene": 40
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+    "id": "FDC 173756",
+    "url": "https://fdc.nal.usda.gov/food-details/173756/nutrients"
+   },
+   "image": {
+    "src": "/images/alt-roasted-chana.jpg",
+    "width": 1800,
+    "height": 1013,
+    "alt": "Dried dark chickpeas (kala chana)",
+    "title": "Chickpea in black colour.jpg",
+    "artist": "Thamizhpparithi Maari",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chickpea_in_black_colour.jpg"
+   }
+  },
+  {
+   "id": "popcorn",
+   "usda": "popcorn",
+   "name": "Air-popped popcorn",
+   "serving": {
+    "label": "3 cups",
+    "g": 24
+   },
+   "dataNote": "Plain, air-popped. Butter, oil and caramel add significant fat or sugar.",
+   "nutrients": {
+    "energy": 387,
+    "water": 3.32,
+    "protein": 12.9,
+    "fat": 4.54,
+    "satFat": 0.637,
+    "carbs": 77.8,
+    "fibre": 14.5,
+    "sugars": 0.87,
+    "calcium": 7,
+    "iron": 3.19,
+    "magnesium": 144,
+    "phosphorus": 358,
+    "potassium": 329,
+    "sodium": 8,
+    "zinc": 3.08,
+    "vitC": 0,
+    "folate": 31,
+    "vitA": 10,
+    "vitE": 0.29,
+    "vitK": 1.2,
+    "vitB6": 0.157,
+    "betaCarotene": 89
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Snacks, popcorn, air-popped",
+    "id": "FDC 167959",
+    "url": "https://fdc.nal.usda.gov/food-details/167959/nutrients"
+   },
+   "image": {
+    "src": "/images/alt-popcorn.jpg",
+    "width": 1800,
+    "height": 1344,
+    "alt": "A close-up of plain popped popcorn",
+    "title": "Popcorn up close salted and air popped.jpg",
+    "artist": "HeatherLion (English Wikipedia)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Popcorn_up_close_salted_and_air_popped.jpg"
+   }
+  },
+  {
+   "id": "almonds",
+   "usda": "almonds",
+   "name": "Almonds",
+   "serving": {
+    "label": "about 23 almonds",
+    "g": 28
+   },
+   "dataNote": "Raw, unsalted.",
+   "nutrients": {
+    "energy": 579,
+    "water": 4.41,
+    "protein": 21.2,
+    "fat": 49.9,
+    "satFat": 3.8,
+    "carbs": 21.6,
+    "fibre": 12.5,
+    "sugars": 4.35,
+    "calcium": 269,
+    "iron": 3.71,
+    "magnesium": 270,
+    "phosphorus": 481,
+    "potassium": 733,
+    "sodium": 1,
+    "zinc": 3.12,
+    "vitC": 0,
+    "folate": 44,
+    "vitA": 0,
+    "vitE": 25.6,
+    "vitK": 0,
+    "vitB6": 0.137,
+    "betaCarotene": 1
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Nuts, almonds",
+    "id": "FDC 170567",
+    "url": "https://fdc.nal.usda.gov/food-details/170567/nutrients"
+   },
+   "image": {
+    "src": "/images/alt-almonds.jpg",
+    "width": 1800,
+    "height": 1200,
+    "alt": "A pile of whole almonds",
+    "title": "Mandorle sgusciate.jpg",
+    "artist": "Luigi Chiesa",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Mandorle_sgusciate.jpg"
+   }
+  },
+  {
+   "id": "peanuts",
+   "usda": "peanuts",
+   "name": "Dry-roasted peanuts",
+   "serving": {
+    "label": "a small handful",
+    "g": 28
+   },
+   "dataNote": "Unsalted.",
+   "nutrients": {
+    "energy": 587,
+    "water": 1.81,
+    "protein": 24.4,
+    "fat": 49.7,
+    "satFat": 7.72,
+    "carbs": 21.3,
+    "fibre": 8.4,
+    "sugars": 4.9,
+    "calcium": 58,
+    "iron": 1.58,
+    "magnesium": 178,
+    "phosphorus": 363,
+    "potassium": 634,
+    "sodium": 6,
+    "zinc": 2.77,
+    "vitC": 0,
+    "folate": 97,
+    "vitA": 0,
+    "vitE": 4.93,
+    "vitK": 0,
+    "vitB6": 0.466,
+    "betaCarotene": 0
+   },
+   "source": {
+    "ref": "usda-fdc",
+    "label": "USDA FoodData Central, SR Legacy: Peanuts, all types, dry-roasted, without salt",
+    "id": "FDC 173806",
+    "url": "https://fdc.nal.usda.gov/food-details/173806/nutrients"
+   },
+   "image": {
+    "src": "/images/alt-peanuts.jpg",
+    "width": 1800,
+    "height": 1350,
+    "alt": "Roasted peanuts, many split into halves",
+    "title": "Peanutjar.jpg",
+    "artist": "Flyingdream (English Wikipedia)",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Peanutjar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Peanutjar.jpg"
+   }
+  }
+ ]
+}

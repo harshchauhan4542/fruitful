@@ -1,0 +1,4049 @@
+[
+ {
+  "slug": "apple",
+  "name": "Apple",
+  "scientificName": "Malus domestica",
+  "category": "pome",
+  "nativeTo": "Central Asia",
+  "aka": [
+   {
+    "name": "Seb",
+    "where": "Hindi"
+   },
+   {
+    "name": "Pomme",
+    "where": "French"
+   },
+   {
+    "name": "Manzana",
+    "where": "Spanish"
+   }
+  ],
+  "intro": "Grown in temperate orchards from Kashmir to Washington State, the apple is one of the world's most widely eaten fruits. Most of its fibre and a good share of its polyphenols sit in or just under the skin, so eating it unpeeled matters.",
+  "serving": {
+   "label": "1 medium apple",
+   "g": 182,
+   "basis": "USDA portion: 1 medium (3\" diameter)"
+  },
+  "portions": [
+   {
+    "label": "1 cup, quartered or chopped",
+    "g": 125
+   },
+   {
+    "label": "1 cup slices",
+    "g": 109
+   },
+   {
+    "label": "1 large (3-1/4\" dia)",
+    "g": 223
+   },
+   {
+    "label": "1 medium (3\" dia)",
+    "g": 182
+   },
+   {
+    "label": "1 small (2-3/4\" dia)",
+    "g": 149
+   },
+   {
+    "label": "1 extra small (2-1/2\" dia)",
+    "g": 101
+   }
+  ],
+  "gi": 36,
+  "claims": [
+   {
+    "t": "A medium unpeeled apple provides about 4.4 g of fibre, roughly 16% of the US Daily Value.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   },
+   {
+    "t": "In three large US cohorts, eating more whole apples and pears was associated with a lower risk of type 2 diabetes. These are observational associations, not proof of cause.",
+    "g": "B",
+    "r": [
+     "muraki2013"
+    ]
+   },
+   {
+    "t": "\"An apple a day keeps the doctor away\": a study of over 8,000 US adults found no meaningful difference in doctor visits between daily apple eaters and non-eaters after adjusting for other factors.",
+    "g": "D",
+    "r": [
+     "davis2015"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Apples contain excess fructose and sorbitol and are high in FODMAPs at a typical serve, which can trigger symptoms in people with irritable bowel syndrome.",
+    "r": [
+     "monash"
+    ]
+   },
+   {
+    "t": "People with birch-pollen allergy may get mouth or throat itching from raw apple (oral allergy syndrome). Cooking usually reduces this.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "US": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "CA": [
+    8,
+    9,
+    10
+   ],
+   "UK": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "EU": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "AU": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "seasonNote": "Apples store well, so locally grown fruit is sold for months after harvest.",
+  "color": "#e0404a",
+  "nutrients": {
+   "energy": 52,
+   "water": 85.6,
+   "protein": 0.26,
+   "fat": 0.17,
+   "satFat": 0.028,
+   "carbs": 13.8,
+   "fibre": 2.4,
+   "sugars": 10.4,
+   "calcium": 6,
+   "iron": 0.12,
+   "magnesium": 5,
+   "phosphorus": 11,
+   "potassium": 107,
+   "sodium": 1,
+   "zinc": 0.04,
+   "vitC": 4.6,
+   "folate": 3,
+   "vitA": 3,
+   "vitE": 0.18,
+   "vitK": 2.2,
+   "vitB6": 0.041,
+   "betaCarotene": 27
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+   "id": "FDC 171688",
+   "url": "https://fdc.nal.usda.gov/food-details/171688/nutrients"
+  },
+  "image": {
+   "src": "/images/apple-hq.jpg",
+   "width": 1800,
+   "height": 1013,
+   "alt": "A whole Royal Gala apple beside one cut in half, showing the core and seeds",
+   "title": "Royal Gala apples - whole and halved.jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Gala_apples_-_whole_and_halved.jpg"
+  }
+ },
+ {
+  "slug": "banana",
+  "name": "Banana",
+  "scientificName": "Musa spp.",
+  "category": "tropical",
+  "nativeTo": "Southeast Asia and New Guinea",
+  "aka": [
+   {
+    "name": "Kela",
+    "where": "Hindi"
+   },
+   {
+    "name": "Vazhaipazham",
+    "where": "Tamil"
+   },
+   {
+    "name": "Plátano",
+    "where": "Spanish"
+   }
+  ],
+  "intro": "India is the world's largest banana producer, and the fruit travels to almost every country on earth. Ripeness changes it: as bananas yellow, their starch turns into sugar.",
+  "serving": {
+   "label": "1 medium banana",
+   "g": 118,
+   "basis": "USDA portion: 1 medium (7\" to 7-7/8\" long)"
+  },
+  "portions": [
+   {
+    "label": "1 cup, mashed",
+    "g": 225
+   },
+   {
+    "label": "1 cup, sliced",
+    "g": 150
+   },
+   {
+    "label": "1 extra small (less than 6\" long)",
+    "g": 81
+   },
+   {
+    "label": "1 small (6\" to 6-7/8\" long)",
+    "g": 101
+   },
+   {
+    "label": "1 medium (7\" to 7-7/8\" long)",
+    "g": 118
+   },
+   {
+    "label": "1 large (8\" to 8-7/8\" long)",
+    "g": 136
+   },
+   {
+    "label": "1 extra large (9\" or longer)",
+    "g": 152
+   }
+  ],
+  "gi": 51,
+  "claims": [
+   {
+    "t": "A medium banana provides about 420 mg of potassium, around 9% of the US Daily Value.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   },
+   {
+    "t": "Higher potassium intake lowers blood pressure in adults, and WHO recommends increasing potassium from food. Bananas are one of many potassium sources; vegetables, pulses and dairy contribute too.",
+    "g": "A",
+    "r": [
+     "who-potassium"
+    ]
+   },
+   {
+    "t": "Bananas are often called the best potassium source. Per 100 g, avocado, guava and jackfruit in this library contain more.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "People with advanced chronic kidney disease may need to limit potassium. Follow the advice of a renal dietitian or doctor.",
+    "r": [
+     "ods-potassium"
+    ]
+   },
+   {
+    "t": "Banana is one of the foods associated with latex-fruit syndrome. People allergic to natural rubber latex can react to it.",
+    "r": [
+     "wagner2002"
+    ]
+   },
+   {
+    "t": "Ripe bananas are high in FODMAPs (fructans) at a typical serve; firm, less ripe bananas are better tolerated by many people with IBS.",
+    "r": [
+     "monash"
+    ]
+   }
+  ],
+  "seasons": {
+   "IN": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "AU": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "seasonNote": "Bananas fruit all year in the tropics. In the UK, Canada, most of the US and Europe they are imported year-round.",
+  "color": "#f5cf3a",
+  "nutrients": {
+   "energy": 89,
+   "water": 74.9,
+   "protein": 1.09,
+   "fat": 0.33,
+   "satFat": 0.112,
+   "carbs": 22.8,
+   "fibre": 2.6,
+   "sugars": 12.2,
+   "calcium": 5,
+   "iron": 0.26,
+   "magnesium": 27,
+   "phosphorus": 22,
+   "potassium": 358,
+   "sodium": 1,
+   "zinc": 0.15,
+   "vitC": 8.7,
+   "folate": 20,
+   "vitA": 3,
+   "vitE": 0.1,
+   "vitK": 0.5,
+   "vitB6": 0.367,
+   "betaCarotene": 26
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Bananas, raw",
+   "id": "FDC 173944",
+   "url": "https://fdc.nal.usda.gov/food-details/173944/nutrients"
+  },
+  "image": {
+   "src": "/images/banana.jpg",
+   "width": 1800,
+   "height": 1149,
+   "alt": "Two ripe yellow bananas on a dark background",
+   "title": "Bananas on black background 02.jpg",
+   "artist": "Krzysztof Golik",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bananas_on_black_background_02.jpg"
+  }
+ },
+ {
+  "slug": "orange",
+  "name": "Orange",
+  "scientificName": "Citrus sinensis",
+  "category": "citrus",
+  "nativeTo": "Southern China and Southeast Asia",
+  "aka": [
+   {
+    "name": "Santra / Narangi",
+    "where": "Hindi"
+   },
+   {
+    "name": "Naranja",
+    "where": "Spanish"
+   }
+  ],
+  "intro": "Sweet oranges are a winter fruit across much of the northern hemisphere and a winter fruit again, six months later, in Australia. The pith and membranes that juicing discards carry much of the fibre.",
+  "serving": {
+   "label": "1 orange",
+   "g": 131,
+   "basis": "USDA portion: 1 fruit (2-5/8\" diameter)"
+  },
+  "portions": [
+   {
+    "label": "1 cup, sections",
+    "g": 180
+   },
+   {
+    "label": "1 large (3-1/16\" dia)",
+    "g": 184
+   },
+   {
+    "label": "1 small (2-3/8\" dia)",
+    "g": 96
+   },
+   {
+    "label": "1 fruit (2-5/8\" dia)",
+    "g": 131
+   }
+  ],
+  "gi": 43,
+  "claims": [
+   {
+    "t": "One orange provides about 70 mg of vitamin C, roughly 77% of the US Daily Value.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   },
+   {
+    "t": "A whole orange keeps its fibre (about 3 g). Juice loses most of it and counts toward \"free sugars\" under WHO's definition, while sugars inside whole fruit do not.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "who-sugars"
+    ]
+   },
+   {
+    "t": "Regular vitamin C does not prevent colds in the general population, although it may slightly shorten them.",
+    "g": "D",
+    "r": [
+     "hemila2013"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Citrus can worsen heartburn symptoms in some people with reflux.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "US": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "EU": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "AU": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "seasonNote": "Valencia oranges extend the season into summer in some producing regions.",
+  "color": "#f59a23",
+  "nutrients": {
+   "energy": 47,
+   "water": 86.8,
+   "protein": 0.94,
+   "fat": 0.12,
+   "satFat": 0.015,
+   "carbs": 11.8,
+   "fibre": 2.4,
+   "sugars": 9.35,
+   "calcium": 40,
+   "iron": 0.1,
+   "magnesium": 10,
+   "phosphorus": 14,
+   "potassium": 181,
+   "sodium": 0,
+   "zinc": 0.07,
+   "vitC": 53.2,
+   "folate": 30,
+   "vitA": 11,
+   "vitE": 0.18,
+   "vitK": 0,
+   "vitB6": 0.06,
+   "betaCarotene": 71
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Oranges, raw, all commercial varieties",
+   "id": "FDC 169097",
+   "url": "https://fdc.nal.usda.gov/food-details/169097/nutrients"
+  },
+  "image": {
+   "src": "/images/orange.jpg",
+   "width": 1800,
+   "height": 1156,
+   "alt": "A whole orange beside orange halves and wedges",
+   "title": "Orange-Fruit-Pieces.jpg",
+   "artist": "Evan-Amos",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Orange-Fruit-Pieces.jpg",
+   "blend": true
+  }
+ },
+ {
+  "slug": "guava",
+  "name": "Guava",
+  "scientificName": "Psidium guajava",
+  "category": "tropical",
+  "nativeTo": "Tropical Central and South America",
+  "aka": [
+   {
+    "name": "Amrood",
+    "where": "Hindi"
+   },
+   {
+    "name": "Koyya",
+    "where": "Tamil"
+   },
+   {
+    "name": "Goyave",
+    "where": "French"
+   }
+  ],
+  "intro": "Cheap, fragrant and sold from carts across South Asia, Latin America and Africa, guava is one of the most nutrient-dense everyday fruits. Its vitamin C content is several times that of an orange, weight for weight.",
+  "serving": {
+   "label": "1 guava",
+   "g": 55,
+   "basis": "USDA portion: 1 fruit, without refuse"
+  },
+  "portions": [
+   {
+    "label": "1 cup",
+    "g": 165
+   },
+   {
+    "label": "1 fruit, without refuse",
+    "g": 55
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Per 100 g, common guava contains 228 mg of vitamin C, more than four times the amount in orange (53 mg).",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "Guava provides 5.4 g of fibre per 100 g, one of the highest values among fresh fruits in this library.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "Guava leaf teas and extracts are marketed for blood sugar control. Evidence comes mainly from small or laboratory studies and does not apply to eating the fruit.",
+    "g": "C",
+    "r": []
+   }
+  ],
+  "precautions": [
+   {
+    "t": "The seeds are hard. Some people with sensitive digestion prefer to scoop them out.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ]
+  },
+  "seasonNote": "In north India the winter crop (November–February) is usually considered the best.",
+  "color": "#f08a9a",
+  "nutrients": {
+   "energy": 68,
+   "water": 80.8,
+   "protein": 2.55,
+   "fat": 0.95,
+   "satFat": 0.272,
+   "carbs": 14.3,
+   "fibre": 5.4,
+   "sugars": 8.92,
+   "calcium": 18,
+   "iron": 0.26,
+   "magnesium": 22,
+   "phosphorus": 40,
+   "potassium": 417,
+   "sodium": 2,
+   "zinc": 0.23,
+   "vitC": 228,
+   "folate": 49,
+   "vitA": 31,
+   "vitE": 0.73,
+   "vitK": 2.6,
+   "vitB6": 0.11,
+   "betaCarotene": 374
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Guavas, common, raw",
+   "id": "FDC 173044",
+   "url": "https://fdc.nal.usda.gov/food-details/173044/nutrients"
+  },
+  "image": {
+   "src": "/images/guava-hq.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A whole yellow-green guava beside a halved pink guava",
+   "title": "Guava pink fruit.jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg"
+  }
+ },
+ {
+  "slug": "mango",
+  "name": "Mango",
+  "scientificName": "Mangifera indica",
+  "category": "tropical",
+  "nativeTo": "South Asia",
+  "aka": [
+   {
+    "name": "Aam",
+    "where": "Hindi"
+   },
+   {
+    "name": "Maambazham",
+    "where": "Tamil"
+   },
+   {
+    "name": "Mangue",
+    "where": "French"
+   }
+  ],
+  "intro": "India grows more mangoes than any other country, in hundreds of named varieties from Alphonso to Langra. The fruit is rich in carotenoids, which give its flesh that deep orange colour.",
+  "serving": {
+   "label": "1 cup of mango pieces",
+   "g": 165,
+   "basis": "USDA portion: 1 cup pieces"
+  },
+  "portions": [
+   {
+    "label": "1 cup pieces",
+    "g": 165
+   },
+   {
+    "label": "1 fruit without refuse",
+    "g": 336
+   }
+  ],
+  "gi": 51,
+  "claims": [
+   {
+    "t": "One cup of mango provides about 60 mg of vitamin C (67% DV) and 89 µg RAE of vitamin A from carotenoids.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   },
+   {
+    "t": "Mango is higher in natural sugar than many fruits: 13.7 g per 100 g, compared with 4.9 g in strawberries.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Mango is high in FODMAPs (excess fructose) at a typical serve.",
+    "r": [
+     "monash"
+    ]
+   },
+   {
+    "t": "Mango skin and sap contain compounds related to those in poison ivy. Sensitive people can develop a rash around the mouth; peeling the fruit helps.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "AU": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "EU": [
+    8,
+    9,
+    10
+   ]
+  },
+  "seasonNote": "European mangoes come mainly from southern Spain. Elsewhere mangoes are imported, so availability depends on the exporting country.",
+  "color": "#f7b52c",
+  "nutrients": {
+   "energy": 60,
+   "water": 83.5,
+   "protein": 0.82,
+   "fat": 0.38,
+   "satFat": 0.092,
+   "carbs": 15,
+   "fibre": 1.6,
+   "sugars": 13.7,
+   "calcium": 11,
+   "iron": 0.16,
+   "magnesium": 10,
+   "phosphorus": 14,
+   "potassium": 168,
+   "sodium": 1,
+   "zinc": 0.09,
+   "vitC": 36.4,
+   "folate": 43,
+   "vitA": 54,
+   "vitE": 0.9,
+   "vitK": 4.2,
+   "vitB6": 0.119,
+   "betaCarotene": 640
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Mangos, raw",
+   "id": "FDC 169910",
+   "url": "https://fdc.nal.usda.gov/food-details/169910/nutrients"
+  },
+  "image": {
+   "src": "/images/mango.jpg",
+   "width": 1793,
+   "height": 1024,
+   "alt": "A ripe red and yellow mango beside a cut half showing deep yellow flesh",
+   "title": "Mango and cross section edit.jpg",
+   "artist": "Fir0002 / Flagstaffotos",
+   "license": "GFDL 1.2",
+   "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+   "page": "https://commons.wikimedia.org/wiki/File:Mango_and_cross_section_edit.jpg",
+   "blend": true
+  }
+ },
+ {
+  "slug": "papaya",
+  "name": "Papaya",
+  "scientificName": "Carica papaya",
+  "category": "tropical",
+  "nativeTo": "Southern Mexico and Central America",
+  "aka": [
+   {
+    "name": "Papita",
+    "where": "Hindi"
+   },
+   {
+    "name": "Pawpaw",
+    "where": "Australia"
+   },
+   {
+    "name": "Lechosa",
+    "where": "Venezuela, Caribbean"
+   }
+  ],
+  "intro": "Papaya fruits all year in the tropics and is low in calories for its size. Ripe papaya is a breakfast staple from Kerala to Queensland; green papaya is used as a vegetable.",
+  "serving": {
+   "label": "1 cup of papaya pieces",
+   "g": 145,
+   "basis": "USDA portion: 1 cup 1\" pieces"
+  },
+  "portions": [
+   {
+    "label": "1 cup 1\" pieces",
+    "g": 145
+   },
+   {
+    "label": "1 cup, mashed",
+    "g": 230
+   },
+   {
+    "label": "1 fruit, small",
+    "g": 157
+   },
+   {
+    "label": "1 fruit, large",
+    "g": 781
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "One cup of ripe papaya provides about 88 mg of vitamin C, close to the full US Daily Value, for 62 kcal.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Unripe or semi-ripe papaya contains latex. An animal study found that this latex can cause uterine contractions, while ripe papaya did not. Many health authorities therefore advise avoiding unripe papaya during pregnancy. Human data is limited.",
+    "r": [
+     "adebiyi2002"
+    ]
+   },
+   {
+    "t": "Papaya is one of the foods linked to latex-fruit syndrome.",
+    "r": [
+     "wagner2002"
+    ]
+   }
+  ],
+  "seasons": {
+   "IN": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "AU": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "seasonNote": "Imported year-round in temperate countries.",
+  "color": "#f58a42",
+  "nutrients": {
+   "energy": 43,
+   "water": 88.1,
+   "protein": 0.47,
+   "fat": 0.26,
+   "satFat": 0.081,
+   "carbs": 10.8,
+   "fibre": 1.7,
+   "sugars": 7.82,
+   "calcium": 20,
+   "iron": 0.25,
+   "magnesium": 21,
+   "phosphorus": 10,
+   "potassium": 182,
+   "sodium": 8,
+   "zinc": 0.08,
+   "vitC": 60.9,
+   "folate": 37,
+   "vitA": 47,
+   "vitE": 0.3,
+   "vitK": 2.6,
+   "vitB6": 0.038,
+   "betaCarotene": 274
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Papayas, raw",
+   "id": "FDC 169926",
+   "url": "https://fdc.nal.usda.gov/food-details/169926/nutrients"
+  },
+  "image": {
+   "src": "/images/papaya.jpg",
+   "width": 1350,
+   "height": 1800,
+   "alt": "A ripe papaya cut lengthways, orange flesh full of black seeds, on black",
+   "title": "Papaya half.jpg",
+   "artist": "OKJaguar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Papaya_half.jpg"
+  }
+ },
+ {
+  "slug": "watermelon",
+  "name": "Watermelon",
+  "scientificName": "Citrullus lanatus",
+  "category": "melon",
+  "nativeTo": "Northeast Africa",
+  "aka": [
+   {
+    "name": "Tarbooz",
+    "where": "Hindi"
+   },
+   {
+    "name": "Sandía",
+    "where": "Spanish"
+   },
+   {
+    "name": "Pastèque",
+    "where": "French"
+   }
+  ],
+  "intro": "More than nine-tenths water by weight, watermelon is the summer fruit of almost every warm country. Its red colour comes from lycopene, the same pigment found in tomatoes.",
+  "serving": {
+   "label": "1 cup diced",
+   "g": 152,
+   "basis": "USDA portion: 1 cup, diced"
+  },
+  "portions": [
+   {
+    "label": "1 cup, balls",
+    "g": 154
+   },
+   {
+    "label": "1 cup, diced",
+    "g": 152
+   },
+   {
+    "label": "1 melon (15\" long x 7-1/2\" dia)",
+    "g": 4518
+   },
+   {
+    "label": "1 wedge (approx 1/16 of melon)",
+    "g": 286
+   },
+   {
+    "label": "10 watermelon balls",
+    "g": 122
+   }
+  ],
+  "gi": 76,
+  "claims": [
+   {
+    "t": "Watermelon is 91.4% water by weight, and food water counts toward total daily water intake.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "Watermelon has a high glycaemic index (about 76) but a low glycaemic load per cup, because a cup contains only around 11 g of carbohydrate.",
+    "g": "A",
+    "r": [
+     "atkinson2008",
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Watermelon is high in FODMAPs (fructose, mannitol and fructans) at a typical serve.",
+    "r": [
+     "monash"
+    ]
+   }
+  ],
+  "seasons": {
+   "IN": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "US": [
+    6,
+    7,
+    8
+   ],
+   "CA": [
+    7,
+    8,
+    9
+   ],
+   "EU": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "AU": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  "seasonNote": "Mostly imported in the UK.",
+  "color": "#f0506a",
+  "nutrients": {
+   "energy": 30,
+   "water": 91.4,
+   "protein": 0.61,
+   "fat": 0.15,
+   "satFat": 0.016,
+   "carbs": 7.55,
+   "fibre": 0.4,
+   "sugars": 6.2,
+   "calcium": 7,
+   "iron": 0.24,
+   "magnesium": 10,
+   "phosphorus": 11,
+   "potassium": 112,
+   "sodium": 1,
+   "zinc": 0.1,
+   "vitC": 8.1,
+   "folate": 3,
+   "vitA": 28,
+   "vitE": 0.05,
+   "vitK": 0.1,
+   "vitB6": 0.045,
+   "betaCarotene": 303
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Watermelon, raw",
+   "id": "FDC 167765",
+   "url": "https://fdc.nal.usda.gov/food-details/167765/nutrients"
+  },
+  "image": {
+   "src": "/images/watermelon.jpg",
+   "width": 1800,
+   "height": 1205,
+   "alt": "Wedges of red watermelon lined up on a red surface",
+   "title": "Sliced Watermelon.jpg",
+   "artist": "Harsha K R",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sliced_Watermelon.jpg"
+  }
+ },
+ {
+  "slug": "kiwi",
+  "name": "Kiwifruit",
+  "scientificName": "Actinidia deliciosa",
+  "category": "berry",
+  "nativeTo": "Central and eastern China",
+  "aka": [
+   {
+    "name": "Kiwi",
+    "where": "US, Europe, India"
+   },
+   {
+    "name": "Chinese gooseberry",
+    "where": "historic name"
+   }
+  ],
+  "intro": "Domesticated in New Zealand from a Chinese vine, green kiwifruit is now grown in Italy, Chile and the Himalayan foothills. It is one of the few fruits tested in randomised trials for constipation.",
+  "serving": {
+   "label": "1 kiwifruit",
+   "g": 69,
+   "basis": "USDA portion: 1 fruit (2\" diameter)"
+  },
+  "portions": [
+   {
+    "label": "1 cup, sliced",
+    "g": 180
+   },
+   {
+    "label": "1 fruit (2\" dia)",
+    "g": 69
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "One green kiwifruit provides about 64 mg of vitamin C (71% DV).",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   },
+   {
+    "t": "In randomised trials, eating two green kiwifruit a day increased bowel movements in people with constipation, comparably to prunes or psyllium.",
+    "g": "B",
+    "r": [
+     "gearry2023",
+     "chey2021"
+    ],
+    "goal": "digestion"
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Kiwifruit is a recognised food allergen. Reactions range from oral itching to anaphylaxis and are linked to latex-fruit syndrome.",
+    "r": [
+     "wagner2002"
+    ]
+   },
+   {
+    "t": "Kiwifruit contains moderate vitamin K (about 28 µg each). People taking warfarin should keep vitamin K intake consistent rather than avoid it.",
+    "r": [
+     "ods-vitk",
+     "usda-fdc"
+    ]
+   }
+  ],
+  "seasons": {
+   "US": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "EU": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  "seasonNote": "Kiwifruit stores for months after harvest. New Zealand fruit supplies northern markets from April to October.",
+  "color": "#8cbf3f",
+  "nutrients": {
+   "energy": 61,
+   "water": 83.1,
+   "protein": 1.14,
+   "fat": 0.52,
+   "satFat": 0.029,
+   "carbs": 14.7,
+   "fibre": 3,
+   "sugars": 8.99,
+   "calcium": 34,
+   "iron": 0.31,
+   "magnesium": 17,
+   "phosphorus": 34,
+   "potassium": 312,
+   "sodium": 3,
+   "zinc": 0.14,
+   "vitC": 92.7,
+   "folate": 25,
+   "vitA": 4,
+   "vitE": 1.46,
+   "vitK": 40.3,
+   "vitB6": 0.063,
+   "betaCarotene": 52
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Kiwifruit, green, raw",
+   "id": "FDC 168153",
+   "url": "https://fdc.nal.usda.gov/food-details/168153/nutrients"
+  },
+  "image": {
+   "src": "/images/kiwi.jpg",
+   "width": 1800,
+   "height": 1229,
+   "alt": "Whole brown kiwifruit with halves showing green flesh and black seeds",
+   "title": "Kiwi (Actinidia chinensis) 1 Luc Viatour.jpg",
+   "artist": "Luc Viatour",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour.jpg",
+   "blend": true
+  }
+ },
+ {
+  "slug": "strawberry",
+  "name": "Strawberry",
+  "scientificName": "Fragaria × ananassa",
+  "category": "berry",
+  "nativeTo": "A hybrid first bred in 18th-century France",
+  "aka": [
+   {
+    "name": "Fraise",
+    "where": "French"
+   },
+   {
+    "name": "Fresa / Frutilla",
+    "where": "Spanish"
+   }
+  ],
+  "intro": "The garden strawberry is a cross between two American species. Its season moves around the world, from Spanish fields in spring to British fields in summer and Mahabaleshwar's hills in winter.",
+  "serving": {
+   "label": "1 cup whole strawberries",
+   "g": 144,
+   "basis": "USDA portion: 1 cup, whole"
+  },
+  "portions": [
+   {
+    "label": "1 cup, halves",
+    "g": 152
+   },
+   {
+    "label": "1 cup, pureed",
+    "g": 232
+   },
+   {
+    "label": "1 cup, sliced",
+    "g": 166
+   },
+   {
+    "label": "1 cup, whole",
+    "g": 144
+   },
+   {
+    "label": "1 extra large (1-5/8\" dia)",
+    "g": 27
+   },
+   {
+    "label": "1 large (1-3/8\" dia)",
+    "g": 18
+   },
+   {
+    "label": "1 medium (1-1/4\" dia)",
+    "g": 12
+   },
+   {
+    "label": "1 pint as purchased, yields",
+    "g": 357
+   },
+   {
+    "label": "1 small (1\" dia)",
+    "g": 7
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "A cup of strawberries provides about 85 mg of vitamin C (94% DV) for 46 kcal.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   },
+   {
+    "t": "Strawberries are among the lowest-sugar fruits: 4.9 g per 100 g.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Strawberries are generally low in FODMAPs at a standard serve.",
+    "r": [
+     "monash"
+    ]
+   }
+  ],
+  "seasons": {
+   "IN": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "US": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "CA": [
+    6,
+    7
+   ],
+   "UK": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "EU": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "AU": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "seasonNote": "Glasshouse growing extends the season in the UK and northern Europe. In Australia the season varies by state.",
+  "color": "#e8384f",
+  "nutrients": {
+   "energy": 32,
+   "water": 91,
+   "protein": 0.67,
+   "fat": 0.3,
+   "satFat": 0.015,
+   "carbs": 7.68,
+   "fibre": 2,
+   "sugars": 4.89,
+   "calcium": 16,
+   "iron": 0.41,
+   "magnesium": 13,
+   "phosphorus": 24,
+   "potassium": 153,
+   "sodium": 1,
+   "zinc": 0.14,
+   "vitC": 58.8,
+   "folate": 24,
+   "vitA": 1,
+   "vitE": 0.29,
+   "vitK": 2.2,
+   "vitB6": 0.047,
+   "betaCarotene": 7
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Strawberries, raw",
+   "id": "FDC 167762",
+   "url": "https://fdc.nal.usda.gov/food-details/167762/nutrients"
+  },
+  "image": {
+   "src": "/images/strawberry-hq.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A whole strawberry beside one cut in half, showing pale flesh inside",
+   "title": "Garden strawberry (Fragaria × ananassa).jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa).jpg"
+  }
+ },
+ {
+  "slug": "blueberry",
+  "name": "Blueberry",
+  "scientificName": "Vaccinium spp.",
+  "category": "berry",
+  "nativeTo": "North America",
+  "aka": [
+   {
+    "name": "Myrtille (related bilberry)",
+    "where": "French"
+   },
+   {
+    "name": "Arándano",
+    "where": "Spanish"
+   }
+  ],
+  "intro": "Cultivated highbush blueberries were domesticated in New Jersey barely a century ago and are now grown on every continent except Antarctica. Their colour comes from anthocyanins.",
+  "serving": {
+   "label": "1 cup blueberries",
+   "g": 148,
+   "basis": "USDA portion: 1 cup"
+  },
+  "portions": [
+   {
+    "label": "1 cup",
+    "g": 148
+   },
+   {
+    "label": "50 berries",
+    "g": 68
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "In US cohorts, higher blueberry intake showed one of the strongest associations with lower type 2 diabetes risk among the fruits studied.",
+    "g": "B",
+    "r": [
+     "muraki2013"
+    ]
+   },
+   {
+    "t": "A 6-month trial in adults with metabolic syndrome found one cup a day of blueberries improved some markers of blood vessel function and cholesterol.",
+    "g": "C",
+    "r": [
+     "curtis2019"
+    ]
+   },
+   {
+    "t": "Blueberries are sometimes described as an exceptional vitamin C source. Per 100 g they contain 9.7 mg, much less than guava, kiwifruit or strawberries.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [],
+  "seasons": {
+   "US": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "CA": [
+    7,
+    8,
+    9
+   ],
+   "UK": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "EU": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "AU": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  "seasonNote": "Imported in India; frozen blueberries are a nutritionally comparable option year-round.",
+  "color": "#5a63b8",
+  "nutrients": {
+   "energy": 57,
+   "water": 84.2,
+   "protein": 0.74,
+   "fat": 0.33,
+   "satFat": 0.028,
+   "carbs": 14.5,
+   "fibre": 2.4,
+   "sugars": 9.96,
+   "calcium": 6,
+   "iron": 0.28,
+   "magnesium": 6,
+   "phosphorus": 12,
+   "potassium": 77,
+   "sodium": 1,
+   "zinc": 0.16,
+   "vitC": 9.7,
+   "folate": 6,
+   "vitA": 3,
+   "vitE": 0.57,
+   "vitK": 19.3,
+   "vitB6": 0.052,
+   "betaCarotene": 32
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Blueberries, raw",
+   "id": "FDC 171711",
+   "url": "https://fdc.nal.usda.gov/food-details/171711/nutrients"
+  },
+  "image": {
+   "src": "/images/blueberry-hq.jpg",
+   "width": 1800,
+   "height": 1352,
+   "alt": "A white dish of blueberries with a few loose berries beside it",
+   "title": "Dish of blueberries.jpg",
+   "artist": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dish_of_blueberries.jpg",
+   "blend": true
+  }
+ },
+ {
+  "slug": "grapes",
+  "name": "Grapes",
+  "scientificName": "Vitis vinifera",
+  "category": "other",
+  "nativeTo": "The Caucasus and western Asia",
+  "aka": [
+   {
+    "name": "Angoor",
+    "where": "Hindi"
+   },
+   {
+    "name": "Uvas",
+    "where": "Spanish"
+   },
+   {
+    "name": "Raisin",
+    "where": "French"
+   }
+  ],
+  "intro": "Table grapes are grown from Nashik to California. They are easy to overeat: a cup contains about 23 g of sugar and little fibre.",
+  "serving": {
+   "label": "1 cup grapes",
+   "g": 151,
+   "basis": "USDA portion: 1 cup"
+  },
+  "portions": [
+   {
+    "label": "1 cup",
+    "g": 151
+   },
+   {
+    "label": "10 grapes",
+    "g": 49
+   }
+  ],
+  "gi": 59,
+  "claims": [
+   {
+    "t": "Higher consumption of whole grapes was associated with lower type 2 diabetes risk in US cohorts, while fruit juice was associated with higher risk.",
+    "g": "B",
+    "r": [
+     "muraki2013"
+    ]
+   },
+   {
+    "t": "Grapes are higher in sugar (15.5 g per 100 g) and lower in fibre (0.9 g) than most fruits here.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Whole grapes are a known choking hazard for young children. Cut them lengthways into quarters.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "US": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "CA": [
+    9,
+    10
+   ],
+   "EU": [
+    8,
+    9,
+    10
+   ],
+   "AU": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "seasonNote": "",
+  "color": "#7b4a9e",
+  "nutrients": {
+   "energy": 69,
+   "water": 80.5,
+   "protein": 0.72,
+   "fat": 0.16,
+   "satFat": 0.054,
+   "carbs": 18.1,
+   "fibre": 0.9,
+   "sugars": 15.5,
+   "calcium": 10,
+   "iron": 0.36,
+   "magnesium": 7,
+   "phosphorus": 20,
+   "potassium": 191,
+   "sodium": 2,
+   "zinc": 0.07,
+   "vitC": 3.2,
+   "folate": 2,
+   "vitA": 3,
+   "vitE": 0.19,
+   "vitK": 14.6,
+   "vitB6": 0.086,
+   "betaCarotene": 39
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Grapes, red or green (European type, such as Thompson seedless), raw",
+   "id": "FDC 174683",
+   "url": "https://fdc.nal.usda.gov/food-details/174683/nutrients"
+  },
+  "image": {
+   "src": "/images/grapes.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "Bunches of black and green grapes",
+   "title": "Grapes, Rostov-on-Don, Russia.jpg",
+   "artist": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg"
+  }
+ },
+ {
+  "slug": "pineapple",
+  "name": "Pineapple",
+  "scientificName": "Ananas comosus",
+  "category": "tropical",
+  "nativeTo": "South America (Paraguay and southern Brazil)",
+  "aka": [
+   {
+    "name": "Ananas",
+    "where": "Hindi, French, most of Europe"
+   },
+   {
+    "name": "Piña",
+    "where": "Spanish"
+   }
+  ],
+  "intro": "A pineapple is technically many fruits fused into one. The enzyme bromelain makes your tongue tingle and stops fresh pineapple from setting in jelly.",
+  "serving": {
+   "label": "1 cup of pineapple chunks",
+   "g": 165,
+   "basis": "USDA portion: 1 cup, chunks"
+  },
+  "portions": [
+   {
+    "label": "1 cup, chunks",
+    "g": 165
+   },
+   {
+    "label": "1 fruit",
+    "g": 905
+   },
+   {
+    "label": "1 slice (4-2/3\" dia x 3/4\" thick)",
+    "g": 166
+   },
+   {
+    "label": "1 slice (3-1/2\" dia x 3/4\" thick)",
+    "g": 84
+   },
+   {
+    "label": "1 slice, thin (3-1/2\" dia x 1/2\" thick)",
+    "g": 56
+   }
+  ],
+  "gi": 59,
+  "claims": [
+   {
+    "t": "A cup of pineapple provides about 79 mg of vitamin C (88% DV).",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   },
+   {
+    "t": "Bromelain supplements are promoted for digestion and inflammation. Evidence is limited and does not transfer to eating the fruit.",
+    "g": "C",
+    "r": []
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Bromelain can cause mouth tingling or soreness, especially when eating a lot of fresh pineapple.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "AU": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "seasonNote": "Imported year-round in temperate countries.",
+  "color": "#f2c94c",
+  "nutrients": {
+   "energy": 50,
+   "water": 86,
+   "protein": 0.54,
+   "fat": 0.12,
+   "satFat": 0.009,
+   "carbs": 13.1,
+   "fibre": 1.4,
+   "sugars": 9.85,
+   "calcium": 13,
+   "iron": 0.29,
+   "magnesium": 12,
+   "phosphorus": 8,
+   "potassium": 109,
+   "sodium": 1,
+   "zinc": 0.12,
+   "vitC": 47.8,
+   "folate": 18,
+   "vitA": 3,
+   "vitE": 0.02,
+   "vitK": 0.7,
+   "vitB6": 0.112,
+   "betaCarotene": 35
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Pineapple, raw, all varieties",
+   "id": "FDC 169124",
+   "url": "https://fdc.nal.usda.gov/food-details/169124/nutrients"
+  },
+  "image": {
+   "src": "/images/pineapple.jpg",
+   "width": 1772,
+   "height": 1488,
+   "alt": "A whole pineapple beside one cut lengthways, showing yellow flesh",
+   "title": "Pineapple and cross section.jpg",
+   "artist": "Fir0002 / Flagstaffotos",
+   "license": "GFDL 1.2",
+   "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+   "page": "https://commons.wikimedia.org/wiki/File:Pineapple_and_cross_section.jpg",
+   "blend": true
+  }
+ },
+ {
+  "slug": "pear",
+  "name": "Pear",
+  "scientificName": "Pyrus communis",
+  "category": "pome",
+  "nativeTo": "Europe and western Asia",
+  "aka": [
+   {
+    "name": "Nashpati",
+    "where": "Hindi"
+   },
+   {
+    "name": "Poire",
+    "where": "French"
+   },
+   {
+    "name": "Pera",
+    "where": "Spanish, Italian"
+   }
+  ],
+  "intro": "A ripe pear yields to gentle pressure at the neck. Pears are notably high in fibre and in sorbitol, a sugar alcohol that draws water into the bowel.",
+  "serving": {
+   "label": "1 medium pear",
+   "g": 178,
+   "basis": "USDA portion: 1 medium"
+  },
+  "portions": [
+   {
+    "label": "1 cup, slices",
+    "g": 140
+   },
+   {
+    "label": "1 cup, cubes",
+    "g": 161
+   },
+   {
+    "label": "1 small",
+    "g": 148
+   },
+   {
+    "label": "1 medium",
+    "g": 178
+   },
+   {
+    "label": "1 large",
+    "g": 230
+   }
+  ],
+  "gi": 38,
+  "claims": [
+   {
+    "t": "A medium pear provides about 5.5 g of fibre, nearly 20% of the US Daily Value.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   },
+   {
+    "t": "Whole apple and pear intake was associated with lower type 2 diabetes risk in large cohorts.",
+    "g": "B",
+    "r": [
+     "muraki2013"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Pears are high in FODMAPs (excess fructose and sorbitol) at a typical serve.",
+    "r": [
+     "monash"
+    ]
+   }
+  ],
+  "seasons": {
+   "IN": [
+    7,
+    8,
+    9
+   ],
+   "US": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "CA": [
+    8,
+    9,
+    10
+   ],
+   "UK": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "EU": [
+    8,
+    9,
+    10
+   ],
+   "AU": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "seasonNote": "Like apples, pears store well and are sold for months after harvest.",
+  "color": "#b8cf4a",
+  "nutrients": {
+   "energy": 57,
+   "water": 84,
+   "protein": 0.36,
+   "fat": 0.14,
+   "satFat": 0.022,
+   "carbs": 15.2,
+   "fibre": 3.1,
+   "sugars": 9.75,
+   "calcium": 9,
+   "iron": 0.18,
+   "magnesium": 7,
+   "phosphorus": 12,
+   "potassium": 116,
+   "sodium": 1,
+   "zinc": 0.1,
+   "vitC": 4.3,
+   "folate": 7,
+   "vitA": 1,
+   "vitE": 0.12,
+   "vitK": 4.4,
+   "vitB6": 0.029,
+   "betaCarotene": 14
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Pears, raw",
+   "id": "FDC 169118",
+   "url": "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+  },
+  "image": {
+   "src": "/images/pear.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A green pear beside a pear cut in half, showing white flesh and core",
+   "title": "Pear DS.jpg",
+   "artist": "Augustus Binu",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pear_DS.jpg",
+   "blend": true
+  }
+ },
+ {
+  "slug": "pomegranate",
+  "name": "Pomegranate",
+  "scientificName": "Punica granatum",
+  "category": "other",
+  "nativeTo": "Iran and the region to northern India",
+  "aka": [
+   {
+    "name": "Anar",
+    "where": "Hindi, Persian"
+   },
+   {
+    "name": "Granada",
+    "where": "Spanish"
+   },
+   {
+    "name": "Grenade",
+    "where": "French"
+   }
+  ],
+  "intro": "Each pomegranate holds hundreds of juicy arils around crunchy seeds. Eating the seeds gives you a surprising amount of fibre; drinking the juice does not.",
+  "serving": {
+   "label": "½ cup arils",
+   "g": 87,
+   "basis": "USDA portion: 0.5 cup arils (seed/juice sacs)"
+  },
+  "portions": [
+   {
+    "label": "0.5 cup arils (seed/juice sacs)",
+    "g": 87
+   },
+   {
+    "label": "1 pomegranate (4\" dia)",
+    "g": 282
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Pomegranate arils (with seeds) provide 4 g of fibre per 100 g.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "A meta-analysis of small trials found that pomegranate juice modestly lowered blood pressure. Trials were short and varied in quality.",
+    "g": "C",
+    "r": [
+     "sahebkar2017"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Pomegranate juice may interact with some medicines in a way similar to grapefruit, but human evidence is limited. Ask a pharmacist if you take regular medication and drink it often.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "US": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "EU": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "AU": [
+    3,
+    4,
+    5
+   ]
+  },
+  "seasonNote": "Indian growers manage several cropping seasons, so pomegranates are available most of the year.",
+  "color": "#c8283d",
+  "nutrients": {
+   "energy": 83,
+   "water": 77.9,
+   "protein": 1.67,
+   "fat": 1.17,
+   "satFat": 0.12,
+   "carbs": 18.7,
+   "fibre": 4,
+   "sugars": 13.7,
+   "calcium": 10,
+   "iron": 0.3,
+   "magnesium": 12,
+   "phosphorus": 36,
+   "potassium": 236,
+   "sodium": 3,
+   "zinc": 0.35,
+   "vitC": 10.2,
+   "folate": 38,
+   "vitA": 0,
+   "vitE": 0.6,
+   "vitK": 16.4,
+   "vitB6": 0.075,
+   "betaCarotene": 0
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Pomegranates, raw",
+   "id": "FDC 169134",
+   "url": "https://fdc.nal.usda.gov/food-details/169134/nutrients"
+  },
+  "image": {
+   "src": "/images/pomegranate.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A pomegranate split open to show red arils, beside a whole fruit",
+   "title": "Pomegranate fruit - whole and piece with arils.jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pomegranate_fruit_-_whole_and_piece_with_arils.jpg"
+  }
+ },
+ {
+  "slug": "avocado",
+  "name": "Avocado",
+  "scientificName": "Persea americana",
+  "category": "tropical",
+  "nativeTo": "South-central Mexico",
+  "aka": [
+   {
+    "name": "Butter fruit",
+    "where": "India"
+   },
+   {
+    "name": "Aguacate",
+    "where": "Spanish"
+   },
+   {
+    "name": "Palta",
+    "where": "Chile, Peru, Argentina"
+   }
+  ],
+  "intro": "Avocado is unlike most fruit: low in sugar, high in fat (mostly monounsaturated) and fibre. It is also the most calorie-dense fresh fruit in this library.",
+  "serving": {
+   "label": "⅓ medium avocado",
+   "g": 50,
+   "basis": "USDA NLEA serving (50 g)"
+  },
+  "portions": [
+   {
+    "label": "1 cup, cubes",
+    "g": 150
+   },
+   {
+    "label": "1 cup, pureed",
+    "g": 230
+   },
+   {
+    "label": "1 cup, sliced",
+    "g": 146
+   },
+   {
+    "label": "1 avocado, NS as to Florida or California",
+    "g": 201
+   },
+   {
+    "label": "1 NLEA Serving",
+    "g": 50
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Avocado provides 6.7 g of fibre and 485 mg of potassium per 100 g, with only 0.7 g of sugar.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "In a controlled feeding trial, a moderate-fat diet including one avocado a day lowered LDL cholesterol more than a similar diet without avocado.",
+    "g": "B",
+    "r": [
+     "wang2015"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "At 160 kcal per 100 g, portion size matters more than for most fruits.",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "Avocado is strongly linked to latex-fruit syndrome.",
+    "r": [
+     "wagner2002"
+    ]
+   },
+   {
+    "t": "Avocado contains sorbitol and is high in FODMAPs at larger serves.",
+    "r": [
+     "monash"
+    ]
+   }
+  ],
+  "seasons": {
+   "US": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "EU": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "AU": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "seasonNote": "Imported in India, the UK and Canada; Australian growing regions supply fruit year-round.",
+  "color": "#7da84a",
+  "nutrients": {
+   "energy": 160,
+   "water": 73.2,
+   "protein": 2,
+   "fat": 14.7,
+   "satFat": 2.13,
+   "carbs": 8.53,
+   "fibre": 6.7,
+   "sugars": 0.66,
+   "calcium": 12,
+   "iron": 0.55,
+   "magnesium": 29,
+   "phosphorus": 52,
+   "potassium": 485,
+   "sodium": 7,
+   "zinc": 0.64,
+   "vitC": 10,
+   "folate": 81,
+   "vitA": 7,
+   "vitE": 2.07,
+   "vitK": 21,
+   "vitB6": 0.257,
+   "betaCarotene": 62
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Avocados, raw, all commercial varieties",
+   "id": "FDC 171705",
+   "url": "https://fdc.nal.usda.gov/food-details/171705/nutrients"
+  },
+  "image": {
+   "src": "/images/avocado.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A dark Hass avocado beside a halved avocado with its stone",
+   "title": "Avocado Hass - single and halved.jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Avocado_Hass_-_single_and_halved.jpg"
+  }
+ },
+ {
+  "slug": "amla",
+  "name": "Amla",
+  "scientificName": "Phyllanthus emblica",
+  "category": "other",
+  "nativeTo": "The Indian subcontinent and Southeast Asia",
+  "aka": [
+   {
+    "name": "Indian gooseberry",
+    "where": "English"
+   },
+   {
+    "name": "Nellikai",
+    "where": "Tamil, Kannada"
+   },
+   {
+    "name": "Amalaki",
+    "where": "Sanskrit, Ayurveda"
+   }
+  ],
+  "intro": "Sour, astringent and pale green, amla is eaten raw with salt, pickled, or cooked into murabba across India. It is famous for an exceptionally high vitamin C content, which varies a lot between samples.",
+  "serving": {
+   "label": "1 medium amla (about 30 g)",
+   "g": 30,
+   "basis": "Estimate: amla fruits commonly weigh roughly 20–50 g; no standard portion is published",
+   "estimated": true
+  },
+  "portions": [],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Indian food tables list amla among the richest natural sources of vitamin C. The classic NIN value is 600 mg per 100 g; reported values vary widely with variety, maturity, storage and analysis method.",
+    "g": "A",
+    "r": [
+     "nvif",
+     "ifct2017"
+    ]
+   },
+   {
+    "t": "Amla is widely promoted to \"boost immunity\", cure diabetes or reverse grey hair. We found no high-quality human evidence that eating amla does any of these.",
+    "g": "D",
+    "r": []
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Amla supplements and concentrated extracts are not the same as the fruit. Discuss them with a doctor if you take blood-thinning or diabetes medication.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    11,
+    12,
+    1,
+    2
+   ]
+  },
+  "seasonNote": "Dried, pickled and preserved amla is sold year-round.",
+  "color": "#b9cf5a",
+  "nutrients": {
+   "energy": 58,
+   "water": 81.8,
+   "protein": 0.5,
+   "fat": 0.1,
+   "satFat": null,
+   "carbs": 13.7,
+   "fibre": 3.4,
+   "sugars": null,
+   "calcium": 50,
+   "iron": 1.2,
+   "magnesium": null,
+   "phosphorus": 20,
+   "potassium": null,
+   "sodium": null,
+   "zinc": null,
+   "vitC": 600,
+   "folate": null,
+   "vitA": null,
+   "vitE": null,
+   "vitK": null,
+   "vitB6": null,
+   "betaCarotene": null
+  },
+  "source": {
+   "ref": "nvif",
+   "label": "ICMR-NIN, Nutritive Value of Indian Foods (1989), Emblica officinalis (amla)",
+   "note": "Vitamin C in amla varies widely by cultivar, maturity, storage and analytical method; IFCT 2017 reports a considerably lower value than the classic NVIF figure shown here. NVIF reports crude fibre, which is not directly comparable with the total dietary fibre values USDA gives for other fruits. Values not reported in this source are shown as missing."
+  },
+  "image": {
+   "src": "/images/amla.jpg",
+   "width": 1800,
+   "height": 1091,
+   "alt": "A whole amla beside a halved amla showing pale green flesh and stone",
+   "title": "Phyllanthus emblica - whole and cross section.jpg",
+   "artist": "Salil Kumar Mukherjee",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Phyllanthus_emblica_-_whole_and_cross_section.jpg",
+   "blend": true
+  }
+ },
+ {
+  "slug": "jamun",
+  "name": "Jamun",
+  "scientificName": "Syzygium cumini",
+  "category": "other",
+  "nativeTo": "The Indian subcontinent and Southeast Asia",
+  "aka": [
+   {
+    "name": "Java plum",
+    "where": "English"
+   },
+   {
+    "name": "Jambolan / Black plum",
+    "where": "English"
+   },
+   {
+    "name": "Naval pazham",
+    "where": "Tamil"
+   }
+  ],
+  "intro": "Jamun ripens for a few short weeks at the start of the monsoon, staining fingers and tongues purple. Its deep colour comes from anthocyanins.",
+  "serving": {
+   "label": "1 cup jamun",
+   "g": 135,
+   "basis": "USDA portion: 1 cup"
+  },
+  "portions": [
+   {
+    "label": "1 cup",
+    "g": 135
+   },
+   {
+    "label": "3 fruit",
+    "g": 9
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Jamun provides 14 mg of vitamin C and 60 kcal per 100 g. USDA does not report its fibre or sugar content.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "Jamun seed powder is widely sold for diabetes. Human evidence is limited, and it is not a substitute for prescribed treatment.",
+    "g": "D",
+    "r": []
+   }
+  ],
+  "precautions": [
+   {
+    "t": "If you have diabetes, do not change or stop medication because of jamun or jamun-seed products.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    6,
+    7
+   ]
+  },
+  "seasonNote": "Rarely sold fresh outside South and Southeast Asia.",
+  "color": "#6a2d7a",
+  "nutrients": {
+   "energy": 60,
+   "water": 83.1,
+   "protein": 0.72,
+   "fat": 0.23,
+   "satFat": null,
+   "carbs": 15.6,
+   "fibre": null,
+   "sugars": null,
+   "calcium": 19,
+   "iron": 0.19,
+   "magnesium": 15,
+   "phosphorus": 17,
+   "potassium": 79,
+   "sodium": 14,
+   "zinc": null,
+   "vitC": 14.3,
+   "folate": null,
+   "vitA": 0,
+   "vitE": null,
+   "vitK": null,
+   "vitB6": 0.038,
+   "betaCarotene": null
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Java-plum, (jambolan), raw",
+   "id": "FDC 168150",
+   "url": "https://fdc.nal.usda.gov/food-details/168150/nutrients"
+  },
+  "image": {
+   "src": "/images/jamun.jpg",
+   "width": 1200,
+   "height": 1800,
+   "alt": "Glossy dark purple jamun fruits hanging from a branch",
+   "title": "Syzygium cumini 03.JPG",
+   "artist": "Vinayaraj",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Syzygium_cumini_03.JPG",
+   "position": "50% 30%"
+  }
+ },
+ {
+  "slug": "chikoo",
+  "name": "Chikoo",
+  "scientificName": "Manilkara zapota",
+  "category": "tropical",
+  "nativeTo": "Southern Mexico, Central America and the Caribbean",
+  "aka": [
+   {
+    "name": "Sapodilla",
+    "where": "English"
+   },
+   {
+    "name": "Sapota",
+    "where": "South India"
+   },
+   {
+    "name": "Naseberry",
+    "where": "Jamaica"
+   }
+  ],
+  "intro": "Chikoo tastes of brown sugar and malt, with a grainy, pear-like texture. The tree's latex, chicle, was the original base of chewing gum.",
+  "serving": {
+   "label": "1 chikoo",
+   "g": 170,
+   "basis": "USDA portion: 1 sapodilla"
+  },
+  "portions": [
+   {
+    "label": "1 cup, pulp",
+    "g": 241
+   },
+   {
+    "label": "1 sapodilla",
+    "g": 170
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Chikoo provides 5.3 g of fibre per 100 g, about 9 g in a whole fruit.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "At 83 kcal per 100 g, chikoo is one of the more energy-dense fresh fruits. USDA does not report its sugar content separately.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [],
+  "seasons": {
+   "IN": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "seasonNote": "Grown in western and southern India and available most of the year, with local peaks.",
+  "color": "#b07a4a",
+  "nutrients": {
+   "energy": 83,
+   "water": 78,
+   "protein": 0.44,
+   "fat": 1.1,
+   "satFat": 0.194,
+   "carbs": 20,
+   "fibre": 5.3,
+   "sugars": null,
+   "calcium": 21,
+   "iron": 0.8,
+   "magnesium": 12,
+   "phosphorus": 12,
+   "potassium": 193,
+   "sodium": 12,
+   "zinc": 0.1,
+   "vitC": 14.7,
+   "folate": 14,
+   "vitA": 3,
+   "vitE": null,
+   "vitK": null,
+   "vitB6": 0.037,
+   "betaCarotene": null
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Sapodilla, raw",
+   "id": "FDC 167759",
+   "url": "https://fdc.nal.usda.gov/food-details/167759/nutrients"
+  },
+  "image": {
+   "src": "/images/chikoo.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A brown chikoo beside a halved fruit with brown flesh and black seeds",
+   "title": "Sapodilla Malay with seeds.jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sapodilla_Malay_with_seeds.jpg"
+  }
+ },
+ {
+  "slug": "cranberry",
+  "name": "Cranberry",
+  "scientificName": "Vaccinium macrocarpon",
+  "category": "berry",
+  "nativeTo": "Northeastern North America",
+  "aka": [
+   {
+    "name": "Canneberge",
+    "where": "French Canada"
+   },
+   {
+    "name": "Arándano rojo",
+    "where": "Spanish"
+   }
+  ],
+  "intro": "Fresh cranberries are tart enough that most are sweetened before eating, as sauce, juice drinks or dried fruit. Those added sugars change the nutrition considerably.",
+  "serving": {
+   "label": "1 cup whole cranberries",
+   "g": 100,
+   "basis": "USDA portion: 1 cup, whole"
+  },
+  "portions": [
+   {
+    "label": "1 cup, chopped",
+    "g": 110
+   },
+   {
+    "label": "1 cup, whole",
+    "g": 100
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Raw cranberries are low in sugar (4.3 g per 100 g) and provide 3.6 g of fibre. Sweetened dried cranberries and juice drinks contain much more sugar.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "A 2023 Cochrane review found cranberry products reduce the risk of repeat urinary tract infections in women with recurrent UTIs, in children, and after some medical procedures.",
+    "g": "B",
+    "r": [
+     "williams2023"
+    ]
+   },
+   {
+    "t": "Cranberry does not treat an existing urinary tract infection. See a doctor for symptoms.",
+    "g": "D",
+    "r": [
+     "nccih-cranberry"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Large amounts of cranberry products may interact with warfarin. Ask your doctor before regular use.",
+    "r": [
+     "nccih-cranberry"
+    ]
+   }
+  ],
+  "seasons": {
+   "US": [
+    9,
+    10,
+    11
+   ],
+   "CA": [
+    9,
+    10,
+    11
+   ]
+  },
+  "seasonNote": "Fresh cranberries are mostly sold in autumn; frozen and dried ones are sold year-round.",
+  "color": "#b81f3a",
+  "nutrients": {
+   "energy": 46,
+   "water": 87.3,
+   "protein": 0.46,
+   "fat": 0.13,
+   "satFat": 0.008,
+   "carbs": 12,
+   "fibre": 3.6,
+   "sugars": 4.27,
+   "calcium": 8,
+   "iron": 0.23,
+   "magnesium": 6,
+   "phosphorus": 11,
+   "potassium": 80,
+   "sodium": 2,
+   "zinc": 0.09,
+   "vitC": 14,
+   "folate": 1,
+   "vitA": 3,
+   "vitE": 1.32,
+   "vitK": 5,
+   "vitB6": 0.057,
+   "betaCarotene": 38
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Cranberries, raw",
+   "id": "FDC 171722",
+   "url": "https://fdc.nal.usda.gov/food-details/171722/nutrients"
+  },
+  "image": {
+   "src": "/images/cranberry-hq.jpg",
+   "width": 1800,
+   "height": 1350,
+   "alt": "A close view of fresh red cranberries",
+   "title": "2021-10-22 19 08 18 Cranberries in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+   "artist": "Famartin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-10-22_19_08_18_Cranberries_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+  }
+ },
+ {
+  "slug": "peach",
+  "name": "Peach",
+  "scientificName": "Prunus persica",
+  "category": "stone",
+  "nativeTo": "Northwest China",
+  "aka": [
+   {
+    "name": "Aadoo",
+    "where": "Hindi"
+   },
+   {
+    "name": "Melocotón / Durazno",
+    "where": "Spanish"
+   },
+   {
+    "name": "Pêche",
+    "where": "French"
+   }
+  ],
+  "intro": "A summer stone fruit grown from Georgia (USA) to Spain to the Himalayan hills. Ripe peaches are mostly water and fairly low in calories.",
+  "serving": {
+   "label": "1 medium peach",
+   "g": 150,
+   "basis": "USDA portion: 1 medium (2-2/3\" diameter)"
+  },
+  "portions": [
+   {
+    "label": "1 cup slices",
+    "g": 154
+   },
+   {
+    "label": "1 small (2-1/2\" dia)",
+    "g": 130
+   },
+   {
+    "label": "1 medium (2-2/3\" dia)",
+    "g": 150
+   },
+   {
+    "label": "1 large (2-3/4\" dia)",
+    "g": 175
+   },
+   {
+    "label": "1 extra large (3\" dia)",
+    "g": 224
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "A medium peach contains 59 kcal and 89% water.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Peaches contain sorbitol and are high in FODMAPs at a typical serve.",
+    "r": [
+     "monash"
+    ]
+   },
+   {
+    "t": "Peach is a common trigger of fruit allergy in southern Europe; reactions range from mild to severe.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    5,
+    6,
+    7
+   ],
+   "US": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "CA": [
+    7,
+    8,
+    9
+   ],
+   "EU": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "AU": [
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  "seasonNote": "",
+  "color": "#f7a072",
+  "nutrients": {
+   "energy": 39,
+   "water": 88.9,
+   "protein": 0.91,
+   "fat": 0.25,
+   "satFat": 0.019,
+   "carbs": 9.54,
+   "fibre": 1.5,
+   "sugars": 8.39,
+   "calcium": 6,
+   "iron": 0.25,
+   "magnesium": 9,
+   "phosphorus": 20,
+   "potassium": 190,
+   "sodium": 0,
+   "zinc": 0.17,
+   "vitC": 6.6,
+   "folate": 4,
+   "vitA": 16,
+   "vitE": 0.73,
+   "vitK": 2.6,
+   "vitB6": 0.025,
+   "betaCarotene": 162
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Peaches, yellow, raw",
+   "id": "FDC 169928",
+   "url": "https://fdc.nal.usda.gov/food-details/169928/nutrients"
+  },
+  "image": {
+   "src": "/images/peach.jpg",
+   "width": 1800,
+   "height": 1226,
+   "alt": "Ripe peaches with one cut in half, showing yellow flesh and stone",
+   "title": "Autumn Red peaches.jpg",
+   "artist": "Jack Dykinga, USDA",
+   "license": "Public domain",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg"
+  }
+ },
+ {
+  "slug": "grapefruit",
+  "name": "Grapefruit",
+  "scientificName": "Citrus × paradisi",
+  "category": "citrus",
+  "nativeTo": "Barbados (a natural hybrid of pomelo and sweet orange)",
+  "aka": [
+   {
+    "name": "Pomelo (related, not identical)",
+    "where": "Asia"
+   },
+   {
+    "name": "Toronja / Pomelo",
+    "where": "Spanish"
+   }
+  ],
+  "intro": "Grapefruit is low in calories and rich in vitamin C, but it carries the most important food–drug interaction warning of any fruit.",
+  "serving": {
+   "label": "½ medium grapefruit",
+   "g": 128,
+   "basis": "USDA portion: 0.5 medium (approx 4\" diameter)"
+  },
+  "portions": [
+   {
+    "label": "1 cup sections, with juice",
+    "g": 230
+   },
+   {
+    "label": "0.5 large (approx 4-1/2\" dia)",
+    "g": 166
+   },
+   {
+    "label": "0.5 medium (approx 4\" dia)",
+    "g": 128
+   },
+   {
+    "label": "0.5 small (approx 3-1/2\" dia)",
+    "g": 100
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Half a grapefruit provides about 44 mg of vitamin C (49% DV) for 41 kcal.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Grapefruit and its juice can sharply raise blood levels of more than 85 medicines, including some statins, blood-pressure drugs and immunosuppressants. One glass can be enough and the effect can last over 24 hours. Pomelo and Seville orange act similarly. Check every medicine with a pharmacist.",
+    "r": [
+     "bailey2013",
+     "fda-grapefruit"
+    ]
+   }
+  ],
+  "seasons": {
+   "US": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "seasonNote": "Imported in most other countries.",
+  "color": "#f27c6a",
+  "nutrients": {
+   "energy": 32,
+   "water": 90.9,
+   "protein": 0.63,
+   "fat": 0.1,
+   "satFat": 0.014,
+   "carbs": 8.08,
+   "fibre": 1.1,
+   "sugars": 6.98,
+   "calcium": 12,
+   "iron": 0.09,
+   "magnesium": 8,
+   "phosphorus": 8,
+   "potassium": 139,
+   "sodium": 0,
+   "zinc": 0.07,
+   "vitC": 34.4,
+   "folate": 10,
+   "vitA": 46,
+   "vitE": 0.13,
+   "vitK": 0,
+   "vitB6": 0.042,
+   "betaCarotene": 552
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Grapefruit, raw, pink and red and white, all areas",
+   "id": "FDC 173033",
+   "url": "https://fdc.nal.usda.gov/food-details/173033/nutrients"
+  },
+  "image": {
+   "src": "/images/grapefruit.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A whole grapefruit beside a halved pink grapefruit and a segment",
+   "title": "Grapefruits - whole-halved-segments.jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grapefruits_-_whole-halved-segments.jpg"
+  }
+ },
+ {
+  "slug": "starfruit",
+  "name": "Starfruit",
+  "scientificName": "Averrhoa carambola",
+  "category": "tropical",
+  "nativeTo": "Southeast Asia",
+  "aka": [
+   {
+    "name": "Carambola",
+    "where": "English, Spanish"
+   },
+   {
+    "name": "Kamrakh",
+    "where": "Hindi"
+   }
+  ],
+  "intro": "Sliced crossways, carambola makes five-pointed stars. It is low in calories, but it is the one fruit in this library that can be dangerous for a specific group of people.",
+  "serving": {
+   "label": "1 medium starfruit",
+   "g": 91,
+   "basis": "USDA portion: 1 medium (3-5/8\" long)"
+  },
+  "portions": [
+   {
+    "label": "1 cup, cubes",
+    "g": 132
+   },
+   {
+    "label": "1 cup, sliced",
+    "g": 108
+   },
+   {
+    "label": "1 large (4-1/2\" long)",
+    "g": 124
+   },
+   {
+    "label": "1 medium (3-5/8\" long)",
+    "g": 91
+   },
+   {
+    "label": "1 small (3-1/8\" long)",
+    "g": 70
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Starfruit provides 31 kcal and 34 mg of vitamin C per 100 g.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Do not eat starfruit or drink its juice if you have kidney disease or reduced kidney function. It contains a neurotoxin (caramboxin) and oxalate that impaired kidneys cannot clear. Reported effects include hiccups, confusion, seizures and death, sometimes after a small amount.",
+    "r": [
+     "neto2003",
+     "garciacairasco2013"
+    ],
+    "severe": true
+   }
+  ],
+  "seasons": {},
+  "seasonNote": "We do not yet have reliable season data for starfruit in our regions.",
+  "color": "#f0c23c",
+  "nutrients": {
+   "energy": 31,
+   "water": 91.4,
+   "protein": 1.04,
+   "fat": 0.33,
+   "satFat": 0.019,
+   "carbs": 6.73,
+   "fibre": 2.8,
+   "sugars": 3.98,
+   "calcium": 3,
+   "iron": 0.08,
+   "magnesium": 10,
+   "phosphorus": 12,
+   "potassium": 133,
+   "sodium": 2,
+   "zinc": 0.12,
+   "vitC": 34.4,
+   "folate": 12,
+   "vitA": 3,
+   "vitE": 0.15,
+   "vitK": 0,
+   "vitB6": 0.017,
+   "betaCarotene": 25
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Carambola, (starfruit), raw",
+   "id": "FDC 171715",
+   "url": "https://fdc.nal.usda.gov/food-details/171715/nutrients"
+  },
+  "image": {
+   "src": "/images/starfruit.jpg",
+   "width": 1800,
+   "height": 908,
+   "alt": "A whole starfruit beside star-shaped slices",
+   "title": "Carambola Starfruit.jpg",
+   "artist": "SMasters",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Carambola_Starfruit.jpg",
+   "blend": true
+  }
+ },
+ {
+  "slug": "cherry",
+  "name": "Sweet cherry",
+  "scientificName": "Prunus avium",
+  "category": "stone",
+  "nativeTo": "Europe and western Asia",
+  "aka": [
+   {
+    "name": "Cerise",
+    "where": "French"
+   },
+   {
+    "name": "Cereza",
+    "where": "Spanish"
+   },
+   {
+    "name": "Gilas",
+    "where": "Hindi (Kashmir)"
+   }
+  ],
+  "intro": "Cherries have a short, intense season in early summer, peaking in December in Australia. Sweet cherries are eaten fresh; sour cherries are mostly cooked.",
+  "serving": {
+   "label": "1 cup pitted cherries",
+   "g": 154,
+   "basis": "USDA portion: 1 cup, without pits"
+  },
+  "portions": [
+   {
+    "label": "1 cup, with pits, yields",
+    "g": 138
+   },
+   {
+    "label": "1 cup, without pits",
+    "g": 154
+   },
+   {
+    "label": "1 cherry",
+    "g": 8.2
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Sweet cherries provide 222 mg of potassium and 12.8 g of sugar per 100 g.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "Tart cherry juice is marketed for sleep and gout. Studies are small and short, and they concern juice concentrates rather than fresh sweet cherries.",
+    "g": "C",
+    "r": []
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Cherries are high in FODMAPs (fructose and sorbitol) at a typical serve.",
+    "r": [
+     "monash"
+    ]
+   },
+   {
+    "t": "Pits are a choking hazard for young children. Remove them first.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    5,
+    6
+   ],
+   "US": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "CA": [
+    6,
+    7,
+    8
+   ],
+   "UK": [
+    6,
+    7,
+    8
+   ],
+   "EU": [
+    5,
+    6,
+    7
+   ],
+   "AU": [
+    11,
+    12,
+    1
+   ]
+  },
+  "seasonNote": "",
+  "color": "#b01f35",
+  "nutrients": {
+   "energy": 63,
+   "water": 82.2,
+   "protein": 1.06,
+   "fat": 0.2,
+   "satFat": 0.038,
+   "carbs": 16,
+   "fibre": 2.1,
+   "sugars": 12.8,
+   "calcium": 13,
+   "iron": 0.36,
+   "magnesium": 11,
+   "phosphorus": 21,
+   "potassium": 222,
+   "sodium": 0,
+   "zinc": 0.07,
+   "vitC": 7,
+   "folate": 4,
+   "vitA": 3,
+   "vitE": 0.07,
+   "vitK": 2.1,
+   "vitB6": 0.049,
+   "betaCarotene": 38
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Cherries, sweet, raw",
+   "id": "FDC 171719",
+   "url": "https://fdc.nal.usda.gov/food-details/171719/nutrients"
+  },
+  "image": {
+   "src": "/images/cherry.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "Clusters of dark red sweet cherries on the branch",
+   "title": "Chãos Walk 08 (18233517831).jpg",
+   "artist": "Ronnie Macdonald",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A3os_Walk_08_(18233517831).jpg"
+  }
+ },
+ {
+  "slug": "lychee",
+  "name": "Lychee",
+  "scientificName": "Litchi chinensis",
+  "category": "tropical",
+  "nativeTo": "Southern China",
+  "aka": [
+   {
+    "name": "Litchi",
+    "where": "India, France"
+   },
+   {
+    "name": "Lichi",
+    "where": "Hindi"
+   }
+  ],
+  "intro": "Peel the pink, leathery skin and you find translucent, perfumed flesh. Muzaffarpur in Bihar is India's best-known lychee region.",
+  "serving": {
+   "label": "10 lychees",
+   "g": 96,
+   "basis": "Derived from USDA portion: 1 fruit without refuse = 9.6 g",
+   "derived": true
+  },
+  "portions": [
+   {
+    "label": "1 cup",
+    "g": 190
+   },
+   {
+    "label": "1 fruit without refuse",
+    "g": 9.6
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Lychee provides 71.5 mg of vitamin C per 100 g, about 69 mg in ten fruits.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Outbreaks of acute encephalopathy in Muzaffarpur were linked to undernourished children eating lychees, especially unripe ones, and skipping the evening meal. Lychee toxins can cause severe low blood sugar in that situation. Children should eat lychees after a proper meal and avoid unripe fruit.",
+    "r": [
+     "shrivastava2017"
+    ]
+   }
+  ],
+  "seasons": {
+   "IN": [
+    5,
+    6
+   ],
+   "AU": [
+    11,
+    12,
+    1,
+    2
+   ]
+  },
+  "seasonNote": "Imported fresh in Europe and North America for short periods; canned lychee is usually in sugar syrup.",
+  "color": "#f1a6ae",
+  "nutrients": {
+   "energy": 66,
+   "water": 81.8,
+   "protein": 0.83,
+   "fat": 0.44,
+   "satFat": 0.099,
+   "carbs": 16.5,
+   "fibre": 1.3,
+   "sugars": 15.2,
+   "calcium": 5,
+   "iron": 0.31,
+   "magnesium": 10,
+   "phosphorus": 31,
+   "potassium": 171,
+   "sodium": 1,
+   "zinc": 0.07,
+   "vitC": 71.5,
+   "folate": 14,
+   "vitA": 0,
+   "vitE": 0.07,
+   "vitK": 0.4,
+   "vitB6": 0.1,
+   "betaCarotene": 0
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Litchis, raw",
+   "id": "FDC 169086",
+   "url": "https://fdc.nal.usda.gov/food-details/169086/nutrients"
+  },
+  "image": {
+   "src": "/images/lychee.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A whole lychee beside a peeled lychee with translucent flesh and its seed",
+   "title": "Lychee fruits and seed.jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lychee_fruits_and_seed.jpg"
+  }
+ },
+ {
+  "slug": "dates",
+  "name": "Medjool date",
+  "scientificName": "Phoenix dactylifera",
+  "category": "other",
+  "nativeTo": "The Middle East and North Africa",
+  "aka": [
+   {
+    "name": "Khajoor",
+    "where": "Hindi, Urdu"
+   },
+   {
+    "name": "Tamr",
+    "where": "Arabic"
+   }
+  ],
+  "intro": "Medjool dates are soft, cured fruit rather than fresh fruit in the usual sense, with most of their water gone. That makes them sweet and very energy-dense.",
+  "serving": {
+   "label": "2 Medjool dates",
+   "g": 48,
+   "basis": "Derived from USDA portion: 1 date, pitted = 24 g",
+   "derived": true
+  },
+  "portions": [
+   {
+    "label": "1 date, pitted",
+    "g": 24
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Medjool dates contain 66.5 g of sugar and 277 kcal per 100 g, several times more than fresh fruits, along with 6.7 g of fibre.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "Gram for gram, dates provide more potassium (696 mg per 100 g) than bananas.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Dates are high in FODMAPs (fructans) at a typical serve.",
+    "r": [
+     "monash"
+    ]
+   }
+  ],
+  "seasons": {
+   "US": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "seasonNote": "Dates are cured and stored, so they are sold year-round almost everywhere.",
+  "color": "#9a5a2e",
+  "nutrients": {
+   "energy": 277,
+   "water": 21.3,
+   "protein": 1.81,
+   "fat": 0.15,
+   "satFat": null,
+   "carbs": 75,
+   "fibre": 6.7,
+   "sugars": 66.5,
+   "calcium": 64,
+   "iron": 0.9,
+   "magnesium": 54,
+   "phosphorus": 62,
+   "potassium": 696,
+   "sodium": 1,
+   "zinc": 0.44,
+   "vitC": 0,
+   "folate": 15,
+   "vitA": 7,
+   "vitE": null,
+   "vitK": 2.7,
+   "vitB6": 0.249,
+   "betaCarotene": 89
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Dates, medjool",
+   "id": "FDC 168191",
+   "url": "https://fdc.nal.usda.gov/food-details/168191/nutrients"
+  },
+  "image": {
+   "src": "/images/dates.jpg",
+   "width": 1800,
+   "height": 1193,
+   "alt": "A whole Medjool date beside one split open with its stone",
+   "title": "Świeży daktyle odmiany MEDJOOL.jpg",
+   "artist": "ORGANIChouse",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%9Awie%C5%BCy_daktyle_odmiany_MEDJOOL.jpg",
+   "blend": true
+  }
+ },
+ {
+  "slug": "fig",
+  "name": "Fig",
+  "scientificName": "Ficus carica",
+  "category": "other",
+  "nativeTo": "The Mediterranean and western Asia",
+  "aka": [
+   {
+    "name": "Anjeer",
+    "where": "Hindi, Persian"
+   },
+   {
+    "name": "Higo",
+    "where": "Spanish"
+   },
+   {
+    "name": "Figue",
+    "where": "French"
+   }
+  ],
+  "intro": "Fresh figs are fragile and seasonal, which is why most of the world eats them dried. Their crunch comes from hundreds of tiny seeds.",
+  "serving": {
+   "label": "2 medium figs",
+   "g": 100,
+   "basis": "Derived from USDA portion: 1 medium (2-1/4\" diameter) = 50 g",
+   "derived": true
+  },
+  "portions": [
+   {
+    "label": "1 large (2-1/2\" dia)",
+    "g": 64
+   },
+   {
+    "label": "1 medium (2-1/4\" dia)",
+    "g": 50
+   },
+   {
+    "label": "1 small (1-1/2\" dia)",
+    "g": 40
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Fresh figs provide 2.9 g of fibre and 35 mg of calcium per 100 g, more calcium than most fresh fruits.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Figs are high in FODMAPs (fructose and fructans) at a typical serve.",
+    "r": [
+     "monash"
+    ]
+   }
+  ],
+  "seasons": {
+   "IN": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "US": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "EU": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "AU": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "seasonNote": "",
+  "color": "#9a4a7a",
+  "nutrients": {
+   "energy": 74,
+   "water": 79.1,
+   "protein": 0.75,
+   "fat": 0.3,
+   "satFat": 0.06,
+   "carbs": 19.2,
+   "fibre": 2.9,
+   "sugars": 16.3,
+   "calcium": 35,
+   "iron": 0.37,
+   "magnesium": 17,
+   "phosphorus": 14,
+   "potassium": 232,
+   "sodium": 1,
+   "zinc": 0.15,
+   "vitC": 2,
+   "folate": 6,
+   "vitA": 7,
+   "vitE": 0.11,
+   "vitK": 4.7,
+   "vitB6": 0.113,
+   "betaCarotene": 85
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Figs, raw",
+   "id": "FDC 173021",
+   "url": "https://fdc.nal.usda.gov/food-details/173021/nutrients"
+  },
+  "image": {
+   "src": "/images/fig-hq.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A whole purple fig beside a halved fig with pink seeded flesh",
+   "title": "Fig (Ficus carica) fruits.jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fig_(Ficus_carica)_fruits.jpg"
+  }
+ },
+ {
+  "slug": "plum",
+  "name": "Plum",
+  "scientificName": "Prunus domestica",
+  "category": "stone",
+  "nativeTo": "The Caucasus and around the Caspian Sea",
+  "aka": [
+   {
+    "name": "Aloo bukhara",
+    "where": "Hindi"
+   },
+   {
+    "name": "Prune (fresh plum)",
+    "where": "French"
+   },
+   {
+    "name": "Ciruela",
+    "where": "Spanish"
+   }
+  ],
+  "intro": "Plums range from tart green gages to sweet purple Victorias. Dried plums are sold as prunes.",
+  "serving": {
+   "label": "2 plums",
+   "g": 132,
+   "basis": "Derived from USDA portion: 1 fruit (2-1/8\" diameter) = 66 g",
+   "derived": true
+  },
+  "portions": [
+   {
+    "label": "1 cup, sliced",
+    "g": 165
+   },
+   {
+    "label": "1 fruit (2-1/8\" dia)",
+    "g": 66
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Two plums contain about 61 kcal and 1.8 g of fibre.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Plums contain sorbitol and are high in FODMAPs at a typical serve.",
+    "r": [
+     "monash"
+    ]
+   }
+  ],
+  "seasons": {
+   "IN": [
+    5,
+    6,
+    7
+   ],
+   "US": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "CA": [
+    8,
+    9
+   ],
+   "UK": [
+    8,
+    9
+   ],
+   "EU": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "AU": [
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  "seasonNote": "",
+  "color": "#7a2f5f",
+  "nutrients": {
+   "energy": 46,
+   "water": 87.2,
+   "protein": 0.7,
+   "fat": 0.28,
+   "satFat": 0.017,
+   "carbs": 11.4,
+   "fibre": 1.4,
+   "sugars": 9.92,
+   "calcium": 6,
+   "iron": 0.17,
+   "magnesium": 7,
+   "phosphorus": 16,
+   "potassium": 157,
+   "sodium": 0,
+   "zinc": 0.1,
+   "vitC": 9.5,
+   "folate": 5,
+   "vitA": 17,
+   "vitE": 0.26,
+   "vitK": 6.4,
+   "vitB6": 0.029,
+   "betaCarotene": 190
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Plums, raw",
+   "id": "FDC 169949",
+   "url": "https://fdc.nal.usda.gov/food-details/169949/nutrients"
+  },
+  "image": {
+   "src": "/images/plum-hq.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A whole dark red plum, a halved plum and a slice, showing red flesh",
+   "title": "Plums African Rose - whole, halved and slice.jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Plums_African_Rose_-_whole,_halved_and_slice.jpg"
+  }
+ },
+ {
+  "slug": "cantaloupe",
+  "name": "Cantaloupe",
+  "scientificName": "Cucumis melo (Cantalupensis group)",
+  "category": "melon",
+  "nativeTo": "Africa and southern Asia (melons in general)",
+  "aka": [
+   {
+    "name": "Rockmelon",
+    "where": "Australia, New Zealand"
+   },
+   {
+    "name": "Muskmelon / Kharbuja",
+    "where": "India"
+   }
+  ],
+  "intro": "Netted, orange-fleshed melons go by different names around the world. Their colour signals beta-carotene: cantaloupe has more vitamin A than any other fruit in this library.",
+  "serving": {
+   "label": "1 cup cubed melon",
+   "g": 160,
+   "basis": "USDA portion: 1 cup, cubes"
+  },
+  "portions": [
+   {
+    "label": "1 cup, balls",
+    "g": 177
+   },
+   {
+    "label": "1 cup, cubes",
+    "g": 160
+   },
+   {
+    "label": "1 cup, diced",
+    "g": 156
+   },
+   {
+    "label": "1 melon, large (about 6-1/2\" dia)",
+    "g": 814
+   },
+   {
+    "label": "1 wedge, large (1/8 of large melon)",
+    "g": 102
+   },
+   {
+    "label": "1 melon, medium (about 5\" dia)",
+    "g": 552
+   },
+   {
+    "label": "1 wedge, medium (1/8 of medium melon)",
+    "g": 69
+   },
+   {
+    "label": "1 melon, small (about 4-1/4\" dia)",
+    "g": 441
+   },
+   {
+    "label": "1 wedge, small (1/8 of small melon)",
+    "g": 55
+   },
+   {
+    "label": "10 cantaloupe balls",
+    "g": 138
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Cantaloupe provides 169 µg RAE of vitamin A per 100 g, from beta-carotene. A cup provides about 30% of the US Daily Value.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   },
+   {
+    "t": "A cup contains about 59 mg of vitamin C and is 90% water.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "The netted rind can carry bacteria such as Listeria and Salmonella. Wash the outside before cutting and refrigerate cut melon. This matters most in pregnancy.",
+    "r": [
+     "nhs-pregnancy"
+    ]
+   }
+  ],
+  "seasons": {
+   "IN": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "US": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "CA": [
+    8,
+    9
+   ],
+   "EU": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "AU": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  "seasonNote": "",
+  "color": "#f6a25a",
+  "nutrients": {
+   "energy": 34,
+   "water": 90.2,
+   "protein": 0.84,
+   "fat": 0.19,
+   "satFat": 0.051,
+   "carbs": 8.16,
+   "fibre": 0.9,
+   "sugars": 7.86,
+   "calcium": 9,
+   "iron": 0.21,
+   "magnesium": 12,
+   "phosphorus": 15,
+   "potassium": 267,
+   "sodium": 16,
+   "zinc": 0.18,
+   "vitC": 36.7,
+   "folate": 21,
+   "vitA": 169,
+   "vitE": 0.05,
+   "vitK": 2.5,
+   "vitB6": 0.072,
+   "betaCarotene": 2020
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Melons, cantaloupe, raw",
+   "id": "FDC 169092",
+   "url": "https://fdc.nal.usda.gov/food-details/169092/nutrients"
+  },
+  "image": {
+   "src": "/images/cantaloupe.jpg",
+   "width": 1800,
+   "height": 1206,
+   "alt": "Cantaloupe melons with one cut open and orange slices in front",
+   "title": "Cucumis melo var. reticulatus (photo by Scott Bauer).jpg",
+   "artist": "Scott Bauer, USDA Agricultural Research Service",
+   "license": "Public domain",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cucumis_melo_var._reticulatus_(photo_by_Scott_Bauer).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cucumis_melo_var._reticulatus_(photo_by_Scott_Bauer).jpg"
+  }
+ },
+ {
+  "slug": "raspberry",
+  "name": "Raspberry",
+  "scientificName": "Rubus idaeus",
+  "category": "berry",
+  "nativeTo": "Europe and northern Asia",
+  "aka": [
+   {
+    "name": "Framboise",
+    "where": "French"
+   },
+   {
+    "name": "Frambuesa",
+    "where": "Spanish"
+   }
+  ],
+  "intro": "Each raspberry is a cluster of tiny fruits, each with its own seed. That structure gives raspberries more fibre than almost any other fresh fruit.",
+  "serving": {
+   "label": "1 cup raspberries",
+   "g": 123,
+   "basis": "USDA portion: 1 cup"
+  },
+  "portions": [
+   {
+    "label": "1 cup",
+    "g": 123
+   },
+   {
+    "label": "1 pint as purchased, yields",
+    "g": 312
+   },
+   {
+    "label": "10 raspberries",
+    "g": 19
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Raspberries provide 6.5 g of fibre per 100 g, about 8 g per cup (29% DV), for 64 kcal.",
+    "g": "A",
+    "r": [
+     "usda-fdc",
+     "fda-dv"
+    ]
+   },
+   {
+    "t": "\"Raspberry ketones\" sold for weight loss are synthetic supplements, not raspberries, and there is no good human evidence that they work.",
+    "g": "D",
+    "r": []
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Raspberries are generally low in FODMAPs at a standard serve.",
+    "r": [
+     "monash"
+    ]
+   }
+  ],
+  "seasons": {
+   "US": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "CA": [
+    7,
+    8
+   ],
+   "UK": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "AU": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "seasonNote": "Frozen raspberries keep their fibre and are often cheaper.",
+  "color": "#d93a63",
+  "nutrients": {
+   "energy": 52,
+   "water": 85.8,
+   "protein": 1.2,
+   "fat": 0.65,
+   "satFat": 0.019,
+   "carbs": 11.9,
+   "fibre": 6.5,
+   "sugars": 4.42,
+   "calcium": 25,
+   "iron": 0.69,
+   "magnesium": 22,
+   "phosphorus": 29,
+   "potassium": 151,
+   "sodium": 1,
+   "zinc": 0.42,
+   "vitC": 26.2,
+   "folate": 21,
+   "vitA": 2,
+   "vitE": 0.87,
+   "vitK": 7.8,
+   "vitB6": 0.055,
+   "betaCarotene": 12
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Raspberries, raw",
+   "id": "FDC 167755",
+   "url": "https://fdc.nal.usda.gov/food-details/167755/nutrients"
+  },
+  "image": {
+   "src": "/images/raspberry-hq.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "A close view of a pile of fresh red raspberries",
+   "title": "Raspberries (Rubus idaeus).jpg",
+   "artist": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg"
+  }
+ },
+ {
+  "slug": "jackfruit",
+  "name": "Jackfruit",
+  "scientificName": "Artocarpus heterophyllus",
+  "category": "tropical",
+  "nativeTo": "The Western Ghats of southern India",
+  "aka": [
+   {
+    "name": "Kathal",
+    "where": "Hindi"
+   },
+   {
+    "name": "Chakka",
+    "where": "Malayalam"
+   },
+   {
+    "name": "Palaa",
+    "where": "Tamil"
+   }
+  ],
+  "intro": "The largest tree fruit in the world, jackfruit can weigh over 30 kg. Ripe bulbs are sweet; unripe jackfruit is cooked as a vegetable and sold abroad as a meat substitute.",
+  "serving": {
+   "label": "1 cup of jackfruit pieces",
+   "g": 151,
+   "basis": "USDA portion: 1 cup 1\" pieces"
+  },
+  "portions": [
+   {
+    "label": "1 cup, sliced",
+    "g": 165
+   },
+   {
+    "label": "1 cup 1\" pieces",
+    "g": 151
+   }
+  ],
+  "gi": null,
+  "claims": [
+   {
+    "t": "Ripe jackfruit provides 448 mg of potassium and 19 g of sugar per 100 g, more of both than banana.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   },
+   {
+    "t": "Unripe jackfruit is promoted as a meat substitute. It has 1.7 g of protein per 100 g (ripe values), far less than meat or pulses.",
+    "g": "A",
+    "r": [
+     "usda-fdc"
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "t": "Some people allergic to birch pollen or latex react to jackfruit.",
+    "r": []
+   }
+  ],
+  "seasons": {
+   "IN": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "seasonNote": "Canned jackfruit is sold year-round internationally; check whether it is packed in syrup or brine.",
+  "color": "#e8b53a",
+  "nutrients": {
+   "energy": 95,
+   "water": 73.5,
+   "protein": 1.72,
+   "fat": 0.64,
+   "satFat": 0.195,
+   "carbs": 23.2,
+   "fibre": 1.5,
+   "sugars": 19.1,
+   "calcium": 24,
+   "iron": 0.23,
+   "magnesium": 29,
+   "phosphorus": 21,
+   "potassium": 448,
+   "sodium": 2,
+   "zinc": 0.13,
+   "vitC": 13.7,
+   "folate": 24,
+   "vitA": 5,
+   "vitE": 0.34,
+   "vitK": null,
+   "vitB6": 0.329,
+   "betaCarotene": 61
+  },
+  "source": {
+   "ref": "usda-fdc",
+   "label": "USDA FoodData Central, SR Legacy: Jackfruit, raw",
+   "id": "FDC 174687",
+   "url": "https://fdc.nal.usda.gov/food-details/174687/nutrients"
+  },
+  "image": {
+   "src": "/images/jackfruit.jpg",
+   "width": 1800,
+   "height": 1255,
+   "alt": "Bright orange jackfruit bulbs arranged on a banana leaf",
+   "title": "Jackfruit Flesh.jpg",
+   "artist": "Mullookkaaran",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jackfruit_Flesh.jpg"
+  }
+ }
+]

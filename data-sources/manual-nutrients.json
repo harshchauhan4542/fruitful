@@ -1,0 +1,12 @@
+{
+  "amla": {
+    "source": "nvif",
+    "sourceLabel": "ICMR-NIN, Nutritive Value of Indian Foods (1989), Emblica officinalis (amla)",
+    "note": "Vitamin C in amla varies widely by cultivar, maturity, storage and analytical method; IFCT 2017 reports a considerably lower value than the classic NVIF figure shown here. NVIF reports crude fibre, which is not directly comparable with the total dietary fibre values USDA gives for other fruits. Values not reported in this source are shown as missing.",
+    "nutrients": {
+      "energy": 58, "water": 81.8, "protein": 0.5, "fat": 0.1, "satFat": null, "carbs": 13.7, "fibre": 3.4, "sugars": null,
+      "calcium": 50, "iron": 1.2, "magnesium": null, "phosphorus": 20, "potassium": null, "sodium": null, "zinc": null,
+      "vitC": 600, "folate": null, "vitA": null, "vitE": null, "vitK": null, "vitB6": null, "betaCarotene": null
+    }
+  }
+}

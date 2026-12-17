@@ -1,0 +1,154 @@
+{
+  "usda-fdc": {
+    "text": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy, April 2018 release.",
+    "url": "https://fdc.nal.usda.gov/"
+  },
+  "nvif": {
+    "text": "Gopalan C, Rama Sastri BV, Balasubramanian SC (revised by Narasinga Rao BS, Deosthale YG, Pant KC). Nutritive Value of Indian Foods. Hyderabad: National Institute of Nutrition, ICMR; 1989.",
+    "url": "https://www.nin.res.in/"
+  },
+  "ifct2017": {
+    "text": "Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K. Indian Food Composition Tables 2017. Hyderabad: National Institute of Nutrition, ICMR; 2017.",
+    "url": "https://www.nin.res.in/"
+  },
+  "fda-dv": {
+    "text": "U.S. Food and Drug Administration. Daily Value on the Nutrition and Supplement Facts Labels (21 CFR 101.9).",
+    "url": "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels"
+  },
+  "who-healthy-diet": {
+    "text": "World Health Organization. Healthy diet. Fact sheet.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+  },
+  "who-sugars": {
+    "text": "World Health Organization. Guideline: Sugars intake for adults and children. Geneva: WHO; 2015.",
+    "url": "https://www.who.int/publications/i/item/9789241549028"
+  },
+  "who-potassium": {
+    "text": "World Health Organization. Guideline: Potassium intake for adults and children. Geneva: WHO; 2012.",
+    "url": "https://www.who.int/publications/i/item/9789241504829"
+  },
+  "atkinson2008": {
+    "text": "Atkinson FS, Foster-Powell K, Brand-Miller JC. International tables of glycemic index and glycemic load values: 2008. Diabetes Care. 2008;31(12):2281–2283.",
+    "url": "https://doi.org/10.2337/dc08-1239"
+  },
+  "reynolds2019": {
+    "text": "Reynolds A, Mann J, Cummings J, Winter N, Mete E, Te Morenga L. Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. Lancet. 2019;393(10170):434–445.",
+    "url": "https://doi.org/10.1016/S0140-6736(18)31809-9"
+  },
+  "efsa-fibre": {
+    "text": "EFSA Panel on Dietetic Products, Nutrition and Allergies. Scientific Opinion on Dietary Reference Values for carbohydrates and dietary fibre. EFSA Journal. 2010;8(3):1462.",
+    "url": "https://doi.org/10.2903/j.efsa.2010.1462"
+  },
+  "aune2017": {
+    "text": "Aune D, Giovannucci E, Boffetta P, et al. Fruit and vegetable intake and the risk of cardiovascular disease, total cancer and all-cause mortality — a systematic review and dose-response meta-analysis of prospective studies. Int J Epidemiol. 2017;46(3):1029–1056.",
+    "url": "https://doi.org/10.1093/ije/dyw319"
+  },
+  "muraki2013": {
+    "text": "Muraki I, Imamura F, Manson JE, et al. Fruit consumption by individual fruits and risk of type 2 diabetes: results from three prospective longitudinal cohort studies. BMJ. 2013;347:f5001.",
+    "url": "https://doi.org/10.1136/bmj.f5001"
+  },
+  "chey2021": {
+    "text": "Chey SW, Chey WD, Jackson K, Eswaran S. Exploratory comparative effectiveness trial of green kiwifruit, psyllium, or prunes in US patients with chronic constipation. Am J Gastroenterol. 2021;116(6):1304–1312.",
+    "url": "https://doi.org/10.14309/ajg.0000000000001149"
+  },
+  "gearry2023": {
+    "text": "Gearry R, Fukudo S, Barbara G, et al. Consumption of 2 green kiwifruits daily improves constipation and abdominal comfort — results of an international multicenter randomized controlled trial. Am J Gastroenterol. 2023;118(6):1058–1068.",
+    "url": "https://doi.org/10.14309/ajg.0000000000002124"
+  },
+  "neto2003": {
+    "text": "Neto MM, da Costa JAC, Garcia-Cairasco N, et al. Intoxication by star fruit (Averrhoa carambola) in 32 uraemic patients: treatment and outcome. Nephrol Dial Transplant. 2003;18(1):120–125.",
+    "url": "https://doi.org/10.1093/ndt/18.1.120"
+  },
+  "garciacairasco2013": {
+    "text": "Garcia-Cairasco N, Moyses-Neto M, Del Vecchio F, et al. Elucidating the neurotoxicity of the star fruit. Angew Chem Int Ed. 2013;52(49):13067–13070.",
+    "url": "https://doi.org/10.1002/anie.201305382"
+  },
+  "bailey2013": {
+    "text": "Bailey DG, Dresser G, Arnold JMO. Grapefruit–medication interactions: forbidden fruit or avoidable consequences? CMAJ. 2013;185(4):309–316.",
+    "url": "https://doi.org/10.1503/cmaj.120951"
+  },
+  "fda-grapefruit": {
+    "text": "U.S. Food and Drug Administration. Grapefruit Juice and Some Drugs Don't Mix. Consumer Update.",
+    "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+  },
+  "williams2023": {
+    "text": "Williams G, Hahn D, Stephens JH, Craig JC, Hodson EM. Cranberries for preventing urinary tract infections. Cochrane Database Syst Rev. 2023;4:CD001321.",
+    "url": "https://doi.org/10.1002/14651858.CD001321.pub7"
+  },
+  "nccih-cranberry": {
+    "text": "National Center for Complementary and Integrative Health (NIH). Cranberry: Usefulness and Safety.",
+    "url": "https://www.nccih.nih.gov/health/cranberry"
+  },
+  "wagner2002": {
+    "text": "Wagner S, Breiteneder H. The latex-fruit syndrome. Biochem Soc Trans. 2002;30(6):935–940.",
+    "url": "https://doi.org/10.1042/bst0300935"
+  },
+  "monash": {
+    "text": "Monash University Department of Gastroenterology. The Monash University Low FODMAP Diet — food guide and app.",
+    "url": "https://www.monashfodmap.com/"
+  },
+  "ods-vitc": {
+    "text": "NIH Office of Dietary Supplements. Vitamin C — Fact Sheet for Health Professionals.",
+    "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+  },
+  "ods-potassium": {
+    "text": "NIH Office of Dietary Supplements. Potassium — Fact Sheet for Health Professionals.",
+    "url": "https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/"
+  },
+  "ods-vitk": {
+    "text": "NIH Office of Dietary Supplements. Vitamin K — Fact Sheet for Health Professionals.",
+    "url": "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+  },
+  "hemila2013": {
+    "text": "Hemilä H, Chalker E. Vitamin C for preventing and treating the common cold. Cochrane Database Syst Rev. 2013;(1):CD000980.",
+    "url": "https://doi.org/10.1002/14651858.CD000980.pub4"
+  },
+  "davis2015": {
+    "text": "Davis MA, Bynum JPW, Sirovich BE. Association between apple consumption and physician visits: appealing the conventional wisdom that an apple a day keeps the doctor away. JAMA Intern Med. 2015;175(5):777–783.",
+    "url": "https://doi.org/10.1001/jamainternmed.2014.5466"
+  },
+  "wang2015": {
+    "text": "Wang L, Bordi PL, Fleming JA, Hill AM, Kris-Etherton PM. Effect of a moderate fat diet with and without avocados on lipoprotein particle number, size and subclasses in overweight and obese adults: a randomized, controlled trial. J Am Heart Assoc. 2015;4(1):e001355.",
+    "url": "https://doi.org/10.1161/JAHA.114.001355"
+  },
+  "curtis2019": {
+    "text": "Curtis PJ, van der Velpen V, Berends L, et al. Blueberries improve biomarkers of cardiometabolic function in participants with metabolic syndrome — results from a 6-month, double-blind, randomized controlled trial. Am J Clin Nutr. 2019;109(6):1535–1545.",
+    "url": "https://doi.org/10.1093/ajcn/nqy380"
+  },
+  "sahebkar2017": {
+    "text": "Sahebkar A, Ferri C, Giorgini P, Bo S, Nachtigal P, Grassi D. Effects of pomegranate juice on blood pressure: a systematic review and meta-analysis of randomized controlled trials. Pharmacol Res. 2017;115:149–161.",
+    "url": "https://doi.org/10.1016/j.phrs.2016.11.018"
+  },
+  "adebiyi2002": {
+    "text": "Adebiyi A, Adaikan PG, Prasad RNV. Papaya (Carica papaya) consumption is unsafe in pregnancy: fact or fable? Scientific evaluation of a common belief in some parts of Asia using a rat model. Br J Nutr. 2002;88(2):199–203.",
+    "url": "https://doi.org/10.1079/BJNBJN2002598"
+  },
+  "shrivastava2017": {
+    "text": "Shrivastava A, Kumar A, Thomas JD, et al. Association of acute toxic encephalopathy with litchi consumption in an outbreak in Muzaffarpur, India, 2014: a case-control study. Lancet Glob Health. 2017;5(4):e458–e466.",
+    "url": "https://doi.org/10.1016/S2214-109X(17)30035-9"
+  },
+  "nhs-5aday": {
+    "text": "NHS. 5 A Day: what counts?",
+    "url": "https://www.nhs.uk/live-well/eat-well/5-a-day/5-a-day-what-counts/"
+  },
+  "nhs-pregnancy": {
+    "text": "NHS. Foods to avoid in pregnancy.",
+    "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+  },
+  "nhs-sugar": {
+    "text": "NHS. Sugar: the facts.",
+    "url": "https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/"
+  },
+  "dga": {
+    "text": "U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2020–2025. 9th ed. December 2020.",
+    "url": "https://www.dietaryguidelines.gov/"
+  },
+  "nhmrc": {
+    "text": "National Health and Medical Research Council. Australian Dietary Guidelines. Canberra: NHMRC; 2013. (Eat for Health.)",
+    "url": "https://www.eatforhealth.gov.au/"
+  },
+  "li2017": {
+    "text": "Li L, Pegg RB, Eitenmiller RR, Chun JY, Kerrihard AL. Selected nutrient analyses of fresh, fresh-stored, and frozen fruits and vegetables. J Food Compos Anal. 2017;59:8–17.",
+    "url": "https://doi.org/10.1016/j.jfca.2017.02.002"
+  }
+}

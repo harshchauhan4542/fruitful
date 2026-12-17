@@ -1,0 +1,32 @@
+{
+  "snacks": [
+    {"id": "chips", "usda": "chips", "name": "Potato chips", "aka": "crisps", "serving": {"label": "1 small packet", "g": 28}, "liquid": false,
+      "note": "Chips are crunchy and salty, which is a big part of their appeal. Roasted chana, popcorn and nuts keep the crunch; fruit swaps the salt for sweetness.",
+      "alternatives": ["roasted-chana", "popcorn", "guava", "apple"]},
+    {"id": "biscuits", "usda": "marie", "name": "Plain biscuits", "aka": "Marie-type tea biscuits", "serving": {"label": "5 biscuits", "g": 28}, "liquid": false,
+      "note": "Tea-time biscuits are easy to eat by the handful. A banana or a guava is just as portable and brings fibre and potassium.",
+      "alternatives": ["banana", "guava", "roasted-chana", "apple"]},
+    {"id": "cookies", "usda": "cookies", "name": "Chocolate chip cookies", "aka": "", "serving": {"label": "2 cookies", "g": 26}, "liquid": false,
+      "note": "Cookies combine sugar and fat in a small, dense package. Fruit provides sweetness with far fewer calories per bite; nuts are similar in energy but bring protein and fibre.",
+      "alternatives": ["apple", "banana", "dates", "almonds"]},
+    {"id": "chocolate", "usda": "chocolate", "name": "Milk chocolate", "aka": "", "serving": {"label": "1 bar", "g": 44}, "liquid": false,
+      "note": "If it's the sweetness you want, two dates or a cup of strawberries deliver it. Dates are still sugary, but they come with fibre and potassium instead of saturated fat.",
+      "alternatives": ["dates", "strawberry", "banana", "almonds"]},
+    {"id": "juice-drink", "usda": "ojdrink", "name": "Packaged orange juice drink", "aka": "juice drink, not 100% juice", "serving": {"label": "1 drink box (250 ml)", "g": 263}, "liquid": true,
+      "note": "Juice drinks are mostly water and sugar. A whole orange has about half the sugar of one box, plus fibre, more vitamin C and something to chew.",
+      "alternatives": ["orange", "guava", "watermelon"]},
+    {"id": "apple-juice", "usda": "applejuice", "name": "100% apple juice", "aka": "", "serving": {"label": "1 glass (240 ml)", "g": 248}, "liquid": true,
+      "note": "Even unsweetened juice counts as free sugar under WHO guidance. The NHS suggests limiting juice to 150 ml a day. A whole apple keeps the fibre that juicing removes.",
+      "alternatives": ["apple", "orange", "pear"]},
+    {"id": "cola", "usda": "cola", "name": "Cola", "aka": "regular, not diet", "serving": {"label": "1 can (355 ml)", "g": 370}, "liquid": true,
+      "note": "A can of cola contains about 37 g of sugar and nothing else of nutritional value. Watermelon or an orange gives sweetness and water with fibre and vitamins.",
+      "alternatives": ["watermelon", "orange", "kiwi"]}
+  ],
+  "alternatives": [
+    {"id": "roasted-chana", "usda": "chickpeas", "name": "Roasted chana", "serving": {"label": "a small handful", "g": 30},
+      "dataNote": "USDA has no entry for roasted chana. Values shown are for dry (raw) chickpeas; dry-roasting removes a little more water, so roasted chana is slightly more energy-dense per gram than shown."},
+    {"id": "popcorn", "usda": "popcorn", "name": "Air-popped popcorn", "serving": {"label": "3 cups", "g": 24}, "dataNote": "Plain, air-popped. Butter, oil and caramel add significant fat or sugar."},
+    {"id": "almonds", "usda": "almonds", "name": "Almonds", "serving": {"label": "about 23 almonds", "g": 28}, "dataNote": "Raw, unsalted."},
+    {"id": "peanuts", "usda": "peanuts", "name": "Dry-roasted peanuts", "serving": {"label": "a small handful", "g": 28}, "dataNote": "Unsalted."}
+  ]
+}

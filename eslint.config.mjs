@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // One-off Node scripts that extract source data; not part of the app.
+    "data-sources/**",
   ]),
 ]);
 
